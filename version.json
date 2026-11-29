@@ -1,9 +1,9 @@
 {
-  "version": "1.30.317",
-  "tag": "v1.30.317",
-  "sha256": "882c0f3ee0e321125b0c59001efee678b03245f4c687619d50fcfb9c320e081b",
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.317/app-release.apk",
+  "version": "1.30.318",
+  "tag": "v1.30.318",
+  "sha256": "38031d81a15b24aeba7a4561f64f202c7ddd5f5055b0e21c9c27d10b1e39d185",
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.318/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "Aggiornamento ufficiale di Chelona v1.30.317.",
-  "publishedAt": "2026-11-29T19:58:58.802Z"
+  "releaseNotes": "Aggiornamento ufficiale di Chelona v1.30.318.",
+  "publishedAt": "2026-11-29T21:25:24.999Z"
 }
