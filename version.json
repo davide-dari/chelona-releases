@@ -1,9 +1,22 @@
 {
-  "version": "1.30.362",
-  "tag": "v1.30.362",
-  "sha256": "a3afa5999d5e2d48641e96aacb33be067aba8c54268df9c2db1bf2ff0bfe652f",
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.362/app-release.apk",
+  "version": "1.30.363",
+  "tag": "v1.30.363",
+  "sha256": "0d27b85dd800274d4243923ff0ebb3c36fbda1249034ad7b11ecb73a936ee7f2",
+  "apkSizeBytes": 28092116,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.363/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "Aggiornamento ufficiale di Chelona v1.30.362.",
-  "publishedAt": "2026-12-07T21:11:32.807Z"
+  "releaseNotes": "- feat(update): redesign update modal/banner, fix download stalls, and publish real changelog history",
+  "highlights": [
+    "feat(update): redesign update modal/banner, fix download stalls, and publish real changelog history"
+  ],
+  "history": [
+    {
+      "version": "1.30.363",
+      "publishedAt": "2026-12-08T23:45:20.387Z",
+      "notes": [
+        "feat(update): redesign update modal/banner, fix download stalls, and publish real changelog history"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-08T23:45:20.387Z"
 }
