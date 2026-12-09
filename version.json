@@ -1,15 +1,22 @@
 {
-  "version": "1.30.368",
-  "tag": "v1.30.368",
-  "sha256": "cdf5a8b9094ddceae8b528b0bd946962fcb22af397469048a195ea89352d4f72",
-  "apkSizeBytes": 28097285,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.368/app-release.apk",
+  "version": "1.30.369",
+  "tag": "v1.30.369",
+  "sha256": "85516c9793de0147392f828cb3a5ca28f1e4496cb10988897120a53819da273a",
+  "apkSizeBytes": 28114220,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.369/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Ridisegna UI con hub iniziale a card per mostrare tutte le sezioni e switcher a 4 colonne",
+  "releaseNotes": "- Volantini: risolvi errori Calaméo tramite token urlsigning, verifica live e alternativa automatica in-app",
   "highlights": [
-    "Ridisegna UI con hub iniziale a card per mostrare tutte le sezioni e switcher a 4 colonne"
+    "Volantini: risolvi errori Calaméo tramite token urlsigning, verifica live e alternativa automatica in-app"
   ],
   "history": [
+    {
+      "version": "1.30.369",
+      "publishedAt": "2026-12-09T22:11:21.033Z",
+      "notes": [
+        "Volantini: risolvi errori Calaméo tramite token urlsigning, verifica live e alternativa automatica in-app"
+      ]
+    },
     {
       "version": "1.30.368",
       "publishedAt": "2026-12-09T21:28:58.397Z",
@@ -53,5 +60,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-09T21:28:58.397Z"
+  "publishedAt": "2026-12-09T22:11:21.033Z"
 }
