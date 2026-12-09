@@ -1,15 +1,22 @@
 {
-  "version": "1.30.367",
-  "tag": "v1.30.367",
-  "sha256": "b691c9d16680ccffbdc0135e08fcbcb61f95ccc190533d1586db4fe06577b447",
-  "apkSizeBytes": 28096014,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.367/app-release.apk",
+  "version": "1.30.368",
+  "tag": "v1.30.368",
+  "sha256": "cdf5a8b9094ddceae8b528b0bd946962fcb22af397469048a195ea89352d4f72",
+  "apkSizeBytes": 28097285,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.368/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Ridisegna UI Posizioni e GPS con tasto radar Salva Qui e card mappa parcheggio",
+  "releaseNotes": "- Ridisegna UI con hub iniziale a card per mostrare tutte le sezioni e switcher a 4 colonne",
   "highlights": [
-    "Ridisegna UI Posizioni e GPS con tasto radar Salva Qui e card mappa parcheggio"
+    "Ridisegna UI con hub iniziale a card per mostrare tutte le sezioni e switcher a 4 colonne"
   ],
   "history": [
+    {
+      "version": "1.30.368",
+      "publishedAt": "2026-12-09T21:28:58.397Z",
+      "notes": [
+        "Ridisegna UI con hub iniziale a card per mostrare tutte le sezioni e switcher a 4 colonne"
+      ]
+    },
     {
       "version": "1.30.367",
       "publishedAt": "2026-12-09T14:59:54.232Z",
@@ -46,5 +53,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-09T14:59:54.232Z"
+  "publishedAt": "2026-12-09T21:28:58.397Z"
 }
