@@ -1,22 +1,29 @@
 {
-  "version": "1.30.363",
-  "tag": "v1.30.363",
-  "sha256": "0108dee4a3efb1ad173ecfaeba9b4438fba18072dc072dc6ad6eb2d9b40190d3",
-  "apkSizeBytes": 28092116,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.363/app-release.apk",
+  "version": "1.30.364",
+  "tag": "v1.30.364",
+  "sha256": "0a629f059c4a4b33e346c943bd9d0ec3da92d9a7839a57441c30e2883c6bced3",
+  "apkSizeBytes": 28096146,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.364/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- feat(update): redesign update modal/banner, fix download stalls, and publish real changelog history",
+  "releaseNotes": "- Aggiornamenti: note di rilascio sempre in italiano nella schermata aggiornamento e CI",
   "highlights": [
-    "feat(update): redesign update modal/banner, fix download stalls, and publish real changelog history"
+    "Aggiornamenti: note di rilascio sempre in italiano nella schermata aggiornamento e CI"
   ],
   "history": [
+    {
+      "version": "1.30.364",
+      "publishedAt": "2026-12-09T00:03:59.159Z",
+      "notes": [
+        "Aggiornamenti: note di rilascio sempre in italiano nella schermata aggiornamento e CI"
+      ]
+    },
     {
       "version": "1.30.363",
       "publishedAt": "2026-12-08T23:46:59.855Z",
       "notes": [
-        "feat(update): redesign update modal/banner, fix download stalls, and publish real changelog history"
+        "Aggiornamenti: nuova grafica di banner e modale di aggiornamento, risolti blocchi durante lo scaricamento e pubblicazione dello storico reale delle novità"
       ]
     }
   ],
-  "publishedAt": "2026-12-08T23:46:59.855Z"
+  "publishedAt": "2026-12-09T00:03:59.159Z"
 }
