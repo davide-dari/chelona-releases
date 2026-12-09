@@ -1,15 +1,22 @@
 {
-  "version": "1.30.369",
-  "tag": "v1.30.369",
-  "sha256": "85516c9793de0147392f828cb3a5ca28f1e4496cb10988897120a53819da273a",
-  "apkSizeBytes": 28114220,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.369/app-release.apk",
+  "version": "1.30.370",
+  "tag": "v1.30.370",
+  "sha256": "739dacecb813f34d8497ebfb263d2843a880170026f420e055356fc3a82b70f3",
+  "apkSizeBytes": 28512522,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.370/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Volantini: risolvi errori Calaméo tramite token urlsigning, verifica live e alternativa automatica in-app",
+  "releaseNotes": "- Volantini: lettura reale offerte nei volantini, ricerca per pagina esatta e spotlight nel lettore",
   "highlights": [
-    "Volantini: risolvi errori Calaméo tramite token urlsigning, verifica live e alternativa automatica in-app"
+    "Volantini: lettura reale offerte nei volantini, ricerca per pagina esatta e spotlight nel lettore"
   ],
   "history": [
+    {
+      "version": "1.30.370",
+      "publishedAt": "2026-12-09T22:40:42.591Z",
+      "notes": [
+        "Volantini: lettura reale offerte nei volantini, ricerca per pagina esatta e spotlight nel lettore"
+      ]
+    },
     {
       "version": "1.30.369",
       "publishedAt": "2026-12-09T22:11:21.033Z",
@@ -60,5 +67,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-09T22:11:21.033Z"
+  "publishedAt": "2026-12-09T22:40:42.591Z"
 }
