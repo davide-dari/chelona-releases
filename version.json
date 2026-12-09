@@ -1,15 +1,22 @@
 {
-  "version": "1.30.365",
-  "tag": "v1.30.365",
-  "sha256": "56b7a1742fffb5c91051cfb60f60e100b05f3ff792e2a3d77f013e7b52938c35",
-  "apkSizeBytes": 28096337,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.365/app-release.apk",
+  "version": "1.30.366",
+  "tag": "v1.30.366",
+  "sha256": "1658a1516d511a58fd5d8b16cf2551a833ac347c0756df1d13a990994311ebc7",
+  "apkSizeBytes": 28094600,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.366/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Aggiornamenti: evita doppia build CI con hash SHA-256 discordanti e aggiungi fallback verifica sui server mirror",
+  "releaseNotes": "- Interfaccia: ridisegna in modo omogeneo header, titoli e tasti indietro in tutte le sezioni",
   "highlights": [
-    "Aggiornamenti: evita doppia build CI con hash SHA-256 discordanti e aggiungi fallback verifica sui server mirror"
+    "Interfaccia: ridisegna in modo omogeneo header, titoli e tasti indietro in tutte le sezioni"
   ],
   "history": [
+    {
+      "version": "1.30.366",
+      "publishedAt": "2026-12-09T12:45:39.012Z",
+      "notes": [
+        "Interfaccia: ridisegna in modo omogeneo header, titoli e tasti indietro in tutte le sezioni"
+      ]
+    },
     {
       "version": "1.30.365",
       "publishedAt": "2026-12-09T08:37:21.997Z",
@@ -32,5 +39,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-09T08:37:21.997Z"
+  "publishedAt": "2026-12-09T12:45:39.012Z"
 }
