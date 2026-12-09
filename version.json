@@ -1,15 +1,22 @@
 {
-  "version": "1.30.364",
-  "tag": "v1.30.364",
-  "sha256": "0a629f059c4a4b33e346c943bd9d0ec3da92d9a7839a57441c30e2883c6bced3",
-  "apkSizeBytes": 28096146,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.364/app-release.apk",
+  "version": "1.30.365",
+  "tag": "v1.30.365",
+  "sha256": "56b7a1742fffb5c91051cfb60f60e100b05f3ff792e2a3d77f013e7b52938c35",
+  "apkSizeBytes": 28096337,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.365/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Aggiornamenti: note di rilascio sempre in italiano nella schermata aggiornamento e CI",
+  "releaseNotes": "- Aggiornamenti: evita doppia build CI con hash SHA-256 discordanti e aggiungi fallback verifica sui server mirror",
   "highlights": [
-    "Aggiornamenti: note di rilascio sempre in italiano nella schermata aggiornamento e CI"
+    "Aggiornamenti: evita doppia build CI con hash SHA-256 discordanti e aggiungi fallback verifica sui server mirror"
   ],
   "history": [
+    {
+      "version": "1.30.365",
+      "publishedAt": "2026-12-09T08:37:21.997Z",
+      "notes": [
+        "Aggiornamenti: evita doppia build CI con hash SHA-256 discordanti e aggiungi fallback verifica sui server mirror"
+      ]
+    },
     {
       "version": "1.30.364",
       "publishedAt": "2026-12-09T00:03:59.159Z",
@@ -25,5 +32,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-09T00:03:59.159Z"
+  "publishedAt": "2026-12-09T08:37:21.997Z"
 }
