@@ -1,15 +1,22 @@
 {
-  "version": "1.30.372",
-  "tag": "v1.30.372",
-  "sha256": "6ce88cbb74f073e311c977496351ceb90371bab6b9fe287c75602a5b616b6349",
-  "apkSizeBytes": 28509687,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.372/app-release.apk",
+  "version": "1.30.373",
+  "tag": "v1.30.373",
+  "sha256": "814d8a2a575b495459b5485599f52a13a95cc35dd728b9e29fb6e54a79709f3b",
+  "apkSizeBytes": 28510264,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.373/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Riscritto motore a griglia 2D con prova unitaria €/kg, blocco sovrascritture legacy e verifica live pagina",
+  "releaseNotes": "- Eliminate initial schermata flash su configured profiles",
   "highlights": [
-    "Riscritto motore a griglia 2D con prova unitaria €/kg, blocco sovrascritture legacy e verifica live pagina"
+    "Eliminate initial schermata flash su configured profiles"
   ],
   "history": [
+    {
+      "version": "1.30.373",
+      "publishedAt": "2026-12-10T15:41:54.791Z",
+      "notes": [
+        "Eliminate initial schermata flash su configured profiles"
+      ]
+    },
     {
       "version": "1.30.372",
       "publishedAt": "2026-12-10T10:14:04.362Z",
@@ -74,5 +81,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-10T10:14:04.362Z"
+  "publishedAt": "2026-12-10T15:41:54.791Z"
 }
