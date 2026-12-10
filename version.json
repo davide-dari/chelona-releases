@@ -1,15 +1,22 @@
 {
-  "version": "1.30.370",
-  "tag": "v1.30.370",
-  "sha256": "739dacecb813f34d8497ebfb263d2843a880170026f420e055356fc3a82b70f3",
-  "apkSizeBytes": 28512522,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.370/app-release.apk",
+  "version": "1.30.372",
+  "tag": "v1.30.372",
+  "sha256": "6ce88cbb74f073e311c977496351ceb90371bab6b9fe287c75602a5b616b6349",
+  "apkSizeBytes": 28509687,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.372/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Volantini: lettura reale offerte nei volantini, ricerca per pagina esatta e spotlight nel lettore",
+  "releaseNotes": "- Riscritto motore a griglia 2D con prova unitaria €/kg, blocco sovrascritture legacy e verifica live pagina",
   "highlights": [
-    "Volantini: lettura reale offerte nei volantini, ricerca per pagina esatta e spotlight nel lettore"
+    "Riscritto motore a griglia 2D con prova unitaria €/kg, blocco sovrascritture legacy e verifica live pagina"
   ],
   "history": [
+    {
+      "version": "1.30.372",
+      "publishedAt": "2026-12-10T10:14:04.362Z",
+      "notes": [
+        "Riscritto motore a griglia 2D con prova unitaria €/kg, blocco sovrascritture legacy e verifica live pagina"
+      ]
+    },
     {
       "version": "1.30.370",
       "publishedAt": "2026-12-09T22:40:42.591Z",
@@ -67,5 +74,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-09T22:40:42.591Z"
+  "publishedAt": "2026-12-10T10:14:04.362Z"
 }
