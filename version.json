@@ -1,15 +1,22 @@
 {
-  "version": "1.30.373",
-  "tag": "v1.30.373",
-  "sha256": "814d8a2a575b495459b5485599f52a13a95cc35dd728b9e29fb6e54a79709f3b",
-  "apkSizeBytes": 28510264,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.373/app-release.apk",
+  "version": "1.30.374",
+  "tag": "v1.30.374",
+  "sha256": "15b3e28530ff294a8232cb6628808f472882dbdcc639b35f36e4a7ae46e5af6e",
+  "apkSizeBytes": 28513514,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.374/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Eliminate initial schermata flash su configured profiles",
+  "releaseNotes": "- Live offers e full sections in Chelona AI, bug/dead-code cleanup e voice notes in Chat + BitChat",
   "highlights": [
-    "Eliminate initial schermata flash su configured profiles"
+    "Live offers e full sections in Chelona AI, bug/dead-code cleanup e voice notes in Chat + BitChat"
   ],
   "history": [
+    {
+      "version": "1.30.374",
+      "publishedAt": "2026-12-10T21:54:53.420Z",
+      "notes": [
+        "Live offers e full sections in Chelona AI, bug/dead-code cleanup e voice notes in Chat + BitChat"
+      ]
+    },
     {
       "version": "1.30.373",
       "publishedAt": "2026-12-10T15:41:54.791Z",
@@ -81,5 +88,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-10T15:41:54.791Z"
+  "publishedAt": "2026-12-10T21:54:53.420Z"
 }
