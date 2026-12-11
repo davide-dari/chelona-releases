@@ -1,15 +1,22 @@
 {
-  "version": "1.30.374",
-  "tag": "v1.30.374",
-  "sha256": "15b3e28530ff294a8232cb6628808f472882dbdcc639b35f36e4a7ae46e5af6e",
-  "apkSizeBytes": 28513514,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.374/app-release.apk",
+  "version": "1.30.375",
+  "tag": "v1.30.375",
+  "sha256": "15036799609fb545dcac968d753d69e5385ae2d6c81a023cb22024290c98f60d",
+  "apkSizeBytes": 28515994,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.375/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Live offers e full sections in Chelona AI, bug/dead-code cleanup e voice notes in Chat + BitChat",
+  "releaseNotes": "- Aggiornamento a Chelona AI response UI, preserve chat state e highlight flyer offers",
   "highlights": [
-    "Live offers e full sections in Chelona AI, bug/dead-code cleanup e voice notes in Chat + BitChat"
+    "Aggiornamento a Chelona AI response UI, preserve chat state e highlight flyer offers"
   ],
   "history": [
+    {
+      "version": "1.30.375",
+      "publishedAt": "2026-12-11T23:29:25.232Z",
+      "notes": [
+        "Aggiornamento a Chelona AI response UI, preserve chat state e highlight flyer offers"
+      ]
+    },
     {
       "version": "1.30.374",
       "publishedAt": "2026-12-10T21:54:53.420Z",
@@ -88,5 +95,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-10T21:54:53.420Z"
+  "publishedAt": "2026-12-11T23:29:25.232Z"
 }
