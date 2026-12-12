@@ -1,15 +1,22 @@
 {
-  "version": "1.30.379",
-  "tag": "v1.30.379",
-  "sha256": "2bd250a6d57dbc6dbd74cdbc758e9dcd254830286f10b0736e4ed5608f2e03ed",
-  "apkSizeBytes": 28543371,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.379/app-release.apk",
+  "version": "1.30.380",
+  "tag": "v1.30.380",
+  "sha256": "0e53fff917668f99d24bbfcdeee1b0cf22470fc1e95c362e6da0c0cb5f924242",
+  "apkSizeBytes": 28791571,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.380/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Auto e Garage: implement automatic odometer systems (BT+GPS, OBD-II BLE, dashboard OCR)",
+  "releaseNotes": "- V1.30.380: rimozione viaggio GPS e foto auto con scontorno trasparente AI",
   "highlights": [
-    "Auto e Garage: implement automatic odometer systems (BT+GPS, OBD-II BLE, dashboard OCR)"
+    "V1.30.380: rimozione viaggio GPS e foto auto con scontorno trasparente AI"
   ],
   "history": [
+    {
+      "version": "1.30.380",
+      "publishedAt": "2026-12-12T23:00:37.442Z",
+      "notes": [
+        "V1.30.380: rimozione viaggio GPS e foto auto con scontorno trasparente AI"
+      ]
+    },
     {
       "version": "1.30.379",
       "publishedAt": "2026-12-12T21:39:34.572Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Aggiornamenti: evita doppia build CI con hash SHA-256 discordanti e aggiungi fallback verifica sui server mirror"
       ]
-    },
-    {
-      "version": "1.30.364",
-      "publishedAt": "2026-12-09T00:03:59.159Z",
-      "notes": [
-        "Aggiornamenti: note di rilascio sempre in italiano nella schermata aggiornamento e CI"
-      ]
     }
   ],
-  "publishedAt": "2026-12-12T21:39:34.572Z"
+  "publishedAt": "2026-12-12T23:00:37.442Z"
 }
