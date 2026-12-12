@@ -1,15 +1,22 @@
 {
-  "version": "1.30.378",
-  "tag": "v1.30.378",
-  "sha256": "350a2273bdfaafc21d09789a5b63af7165fd4bf254a7c2fcb3363063f547186c",
-  "apkSizeBytes": 28534179,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.378/app-release.apk",
+  "version": "1.30.379",
+  "tag": "v1.30.379",
+  "sha256": "2bd250a6d57dbc6dbd74cdbc758e9dcd254830286f10b0736e4ed5608f2e03ed",
+  "apkSizeBytes": 28543371,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.379/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Color barcode scanner green e show store logos su store detection e offers",
+  "releaseNotes": "- Auto e Garage: implement automatic odometer systems (BT+GPS, OBD-II BLE, dashboard OCR)",
   "highlights": [
-    "Color barcode scanner green e show store logos su store detection e offers"
+    "Auto e Garage: implement automatic odometer systems (BT+GPS, OBD-II BLE, dashboard OCR)"
   ],
   "history": [
+    {
+      "version": "1.30.379",
+      "publishedAt": "2026-12-12T21:39:34.572Z",
+      "notes": [
+        "Auto e Garage: implement automatic odometer systems (BT+GPS, OBD-II BLE, dashboard OCR)"
+      ]
+    },
     {
       "version": "1.30.378",
       "publishedAt": "2026-12-12T20:56:59.300Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Aggiornamenti: note di rilascio sempre in italiano nella schermata aggiornamento e CI"
       ]
-    },
-    {
-      "version": "1.30.363",
-      "publishedAt": "2026-12-08T23:46:59.855Z",
-      "notes": [
-        "Aggiornamenti: nuova grafica di banner e modale di aggiornamento, risolti blocchi durante lo scaricamento e pubblicazione dello storico reale delle novità"
-      ]
     }
   ],
-  "publishedAt": "2026-12-12T20:56:59.300Z"
+  "publishedAt": "2026-12-12T21:39:34.572Z"
 }
