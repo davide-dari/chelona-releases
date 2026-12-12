@@ -1,15 +1,22 @@
 {
-  "version": "1.30.375",
-  "tag": "v1.30.375",
-  "sha256": "15036799609fb545dcac968d753d69e5385ae2d6c81a023cb22024290c98f60d",
-  "apkSizeBytes": 28515994,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.375/app-release.apk",
+  "version": "1.30.376",
+  "tag": "v1.30.376",
+  "sha256": "26572aee69406640fe028ed2a13f4a966bac8736220fbc25ebc5c5cb8c6d67e5",
+  "apkSizeBytes": 28521686,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.376/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Aggiornamento a Chelona AI response UI, preserve chat state e highlight flyer offers",
+  "releaseNotes": "- Auto-zoom offers senza box, save price/store a list e detect store via GPS",
   "highlights": [
-    "Aggiornamento a Chelona AI response UI, preserve chat state e highlight flyer offers"
+    "Auto-zoom offers senza box, save price/store a list e detect store via GPS"
   ],
   "history": [
+    {
+      "version": "1.30.376",
+      "publishedAt": "2026-12-12T17:50:37.702Z",
+      "notes": [
+        "Auto-zoom offers senza box, save price/store a list e detect store via GPS"
+      ]
+    },
     {
       "version": "1.30.375",
       "publishedAt": "2026-12-11T23:29:25.232Z",
@@ -95,5 +102,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-11T23:29:25.232Z"
+  "publishedAt": "2026-12-12T17:50:37.702Z"
 }
