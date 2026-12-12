@@ -1,15 +1,22 @@
 {
-  "version": "1.30.377",
-  "tag": "v1.30.377",
-  "sha256": "8b1161a8e980310cc2c03a053f225c5e81de8e876b9c872f5e6fb5e8648c13cf",
-  "apkSizeBytes": 28533917,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.377/app-release.apk",
+  "version": "1.30.378",
+  "tag": "v1.30.378",
+  "sha256": "350a2273bdfaafc21d09789a5b63af7165fd4bf254a7c2fcb3363063f547186c",
+  "apkSizeBytes": 28534179,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.378/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Aggiunta universal multi-supermarket brand e taxonomy product matcher",
+  "releaseNotes": "- Color barcode scanner green e show store logos su store detection e offers",
   "highlights": [
-    "Aggiunta universal multi-supermarket brand e taxonomy product matcher"
+    "Color barcode scanner green e show store logos su store detection e offers"
   ],
   "history": [
+    {
+      "version": "1.30.378",
+      "publishedAt": "2026-12-12T20:56:59.300Z",
+      "notes": [
+        "Color barcode scanner green e show store logos su store detection e offers"
+      ]
+    },
     {
       "version": "1.30.377",
       "publishedAt": "2026-12-12T20:52:54.889Z",
@@ -109,5 +116,5 @@
       ]
     }
   ],
-  "publishedAt": "2026-12-12T20:52:54.889Z"
+  "publishedAt": "2026-12-12T20:56:59.300Z"
 }
