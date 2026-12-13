@@ -1,15 +1,22 @@
 {
-  "version": "1.30.381",
-  "tag": "v1.30.381",
-  "sha256": "d7a75aa4e7d8708fd8bfec7736b1ca55c2499cd9841ec72b1e73ae6df15f5b62",
-  "apkSizeBytes": 28801708,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.381/app-release.apk",
+  "version": "1.30.382",
+  "tag": "v1.30.382",
+  "sha256": "ce07ca3ec561611e8351eb964a227e8f5165066207c2de46c96504d76dc665c1",
+  "apkSizeBytes": 28804287,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.382/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- V1.30.381: console OBD-II completa con sensori live, DTC, VIN e km complessivi auto",
+  "releaseNotes": "- V1.30.382: blocco falsi positivi alimenti/non-food (mandarino vs Mandarina Duck) e sottotipi rigorosi",
   "highlights": [
-    "V1.30.381: console OBD-II completa con sensori live, DTC, VIN e km complessivi auto"
+    "V1.30.382: blocco falsi positivi alimenti/non-food (mandarino vs Mandarina Duck) e sottotipi rigorosi"
   ],
   "history": [
+    {
+      "version": "1.30.382",
+      "publishedAt": "2026-12-13T13:32:39.393Z",
+      "notes": [
+        "V1.30.382: blocco falsi positivi alimenti/non-food (mandarino vs Mandarina Duck) e sottotipi rigorosi"
+      ]
+    },
     {
       "version": "1.30.381",
       "publishedAt": "2026-12-13T12:01:53.639Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Ridisegna UI Posizioni e GPS con tasto radar Salva Qui e card mappa parcheggio"
       ]
-    },
-    {
-      "version": "1.30.366",
-      "publishedAt": "2026-12-09T12:45:39.012Z",
-      "notes": [
-        "Interfaccia: ridisegna in modo omogeneo header, titoli e tasti indietro in tutte le sezioni"
-      ]
     }
   ],
-  "publishedAt": "2026-12-13T12:01:53.639Z"
+  "publishedAt": "2026-12-13T13:32:39.393Z"
 }
