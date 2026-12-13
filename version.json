@@ -1,15 +1,22 @@
 {
-  "version": "1.30.380",
-  "tag": "v1.30.380",
-  "sha256": "0e53fff917668f99d24bbfcdeee1b0cf22470fc1e95c362e6da0c0cb5f924242",
-  "apkSizeBytes": 28791571,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.380/app-release.apk",
+  "version": "1.30.381",
+  "tag": "v1.30.381",
+  "sha256": "d7a75aa4e7d8708fd8bfec7736b1ca55c2499cd9841ec72b1e73ae6df15f5b62",
+  "apkSizeBytes": 28801708,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.381/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- V1.30.380: rimozione viaggio GPS e foto auto con scontorno trasparente AI",
+  "releaseNotes": "- V1.30.381: console OBD-II completa con sensori live, DTC, VIN e km complessivi auto",
   "highlights": [
-    "V1.30.380: rimozione viaggio GPS e foto auto con scontorno trasparente AI"
+    "V1.30.381: console OBD-II completa con sensori live, DTC, VIN e km complessivi auto"
   ],
   "history": [
+    {
+      "version": "1.30.381",
+      "publishedAt": "2026-12-13T12:01:53.639Z",
+      "notes": [
+        "V1.30.381: console OBD-II completa con sensori live, DTC, VIN e km complessivi auto"
+      ]
+    },
     {
       "version": "1.30.380",
       "publishedAt": "2026-12-12T23:00:37.442Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Interfaccia: ridisegna in modo omogeneo header, titoli e tasti indietro in tutte le sezioni"
       ]
-    },
-    {
-      "version": "1.30.365",
-      "publishedAt": "2026-12-09T08:37:21.997Z",
-      "notes": [
-        "Aggiornamenti: evita doppia build CI con hash SHA-256 discordanti e aggiungi fallback verifica sui server mirror"
-      ]
     }
   ],
-  "publishedAt": "2026-12-12T23:00:37.442Z"
+  "publishedAt": "2026-12-13T12:01:53.639Z"
 }
