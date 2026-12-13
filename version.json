@@ -1,15 +1,22 @@
 {
-  "version": "1.30.383",
-  "tag": "v1.30.383",
-  "sha256": "d34d4eba910758ebf5ff793a4b7d37275f9663a4bee5df8a1e676094096f2be2",
-  "apkSizeBytes": 28807570,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.383/app-release.apk",
+  "version": "1.30.384",
+  "tag": "v1.30.384",
+  "sha256": "b060854bb78f14d5c9ca93f66f1057027131710288a45c8118a7f05b27f8f7f7",
+  "apkSizeBytes": 28808303,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.384/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- V1.30.383: riconoscimento semantico alimenti e sanitizzazione offerte in sezione Offerte e Volantini",
+  "releaseNotes": "- V1.30.384: isolamento bidirezionale generico/specialista su tutte le famiglie alimentari (biscotti/Pavesini, formaggi, salumi, pasta)",
   "highlights": [
-    "V1.30.383: riconoscimento semantico alimenti e sanitizzazione offerte in sezione Offerte e Volantini"
+    "V1.30.384: isolamento bidirezionale generico/specialista su tutte le famiglie alimentari (biscotti/Pavesini, formaggi, salumi, pasta)"
   ],
   "history": [
+    {
+      "version": "1.30.384",
+      "publishedAt": "2026-12-13T16:09:12.546Z",
+      "notes": [
+        "V1.30.384: isolamento bidirezionale generico/specialista su tutte le famiglie alimentari (biscotti/Pavesini, formaggi, salumi, pasta)"
+      ]
+    },
     {
       "version": "1.30.383",
       "publishedAt": "2026-12-13T14:32:36.289Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Volantini: risolvi errori Calaméo tramite token urlsigning, verifica live e alternativa automatica in-app"
       ]
-    },
-    {
-      "version": "1.30.368",
-      "publishedAt": "2026-12-09T21:28:58.397Z",
-      "notes": [
-        "Ridisegna UI con hub iniziale a card per mostrare tutte le sezioni e switcher a 4 colonne"
-      ]
     }
   ],
-  "publishedAt": "2026-12-13T14:32:36.289Z"
+  "publishedAt": "2026-12-13T16:09:12.546Z"
 }
