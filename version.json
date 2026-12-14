@@ -1,15 +1,22 @@
 {
-  "version": "1.30.384",
-  "tag": "v1.30.384",
-  "sha256": "b060854bb78f14d5c9ca93f66f1057027131710288a45c8118a7f05b27f8f7f7",
-  "apkSizeBytes": 28808303,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.384/app-release.apk",
+  "version": "1.30.385",
+  "tag": "v1.30.385",
+  "sha256": "af46da3b5ab56822a97c12d6d126cff9c9277cadaad42a4af2dbc8f65c0bc666",
+  "apkSizeBytes": 28809714,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.385/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- V1.30.384: isolamento bidirezionale generico/specialista su tutte le famiglie alimentari (biscotti/Pavesini, formaggi, salumi, pasta)",
+  "releaseNotes": "- Lista della Spesa: ripristina riconoscimento prezzi e supermercati con supporto multi-sottotipo e offerte assortite",
   "highlights": [
-    "V1.30.384: isolamento bidirezionale generico/specialista su tutte le famiglie alimentari (biscotti/Pavesini, formaggi, salumi, pasta)"
+    "Lista della Spesa: ripristina riconoscimento prezzi e supermercati con supporto multi-sottotipo e offerte assortite"
   ],
   "history": [
+    {
+      "version": "1.30.385",
+      "publishedAt": "2026-12-14T21:47:38.071Z",
+      "notes": [
+        "Lista della Spesa: ripristina riconoscimento prezzi e supermercati con supporto multi-sottotipo e offerte assortite"
+      ]
+    },
     {
       "version": "1.30.384",
       "publishedAt": "2026-12-13T16:09:12.546Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Volantini: lettura reale offerte nei volantini, ricerca per pagina esatta e spotlight nel lettore"
       ]
-    },
-    {
-      "version": "1.30.369",
-      "publishedAt": "2026-12-09T22:11:21.033Z",
-      "notes": [
-        "Volantini: risolvi errori Calaméo tramite token urlsigning, verifica live e alternativa automatica in-app"
-      ]
     }
   ],
-  "publishedAt": "2026-12-13T16:09:12.546Z"
+  "publishedAt": "2026-12-14T21:47:38.071Z"
 }
