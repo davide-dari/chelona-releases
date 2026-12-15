@@ -1,15 +1,22 @@
 {
-  "version": "1.30.386",
-  "tag": "v1.30.386",
-  "sha256": "6a85c242e276372ab9e762dfc42f7977ee99cfe62725b9255591c470c0c8de5b",
-  "apkSizeBytes": 28810342,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.386/app-release.apk",
+  "version": "1.30.387",
+  "tag": "v1.30.387",
+  "sha256": "f4b7c111be5da998d830cfa98069e25cc37bbdc243f4238ea8d7395e45de3368",
+  "apkSizeBytes": 28829891,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.387/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Lista della Spesa: elimina blocchi su inserimento, rimozione e spunta articoli",
+  "releaseNotes": "- Arredamento 3D: planner IKEA 2D/3D con inserimento stanza 3D, guida fori 32mm e manuali digitali",
   "highlights": [
-    "Lista della Spesa: elimina blocchi su inserimento, rimozione e spunta articoli"
+    "Arredamento 3D: planner IKEA 2D/3D con inserimento stanza 3D, guida fori 32mm e manuali digitali"
   ],
   "history": [
+    {
+      "version": "1.30.387",
+      "publishedAt": "2026-12-15T13:36:23.015Z",
+      "notes": [
+        "Arredamento 3D: planner IKEA 2D/3D con inserimento stanza 3D, guida fori 32mm e manuali digitali"
+      ]
+    },
     {
       "version": "1.30.386",
       "publishedAt": "2026-12-15T11:22:55.432Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Eliminate initial schermata flash su configured profiles"
       ]
-    },
-    {
-      "version": "1.30.372",
-      "publishedAt": "2026-12-10T10:14:04.362Z",
-      "notes": [
-        "Riscritto motore a griglia 2D con prova unitaria €/kg, blocco sovrascritture legacy e verifica live pagina"
-      ]
     }
   ],
-  "publishedAt": "2026-12-15T11:22:55.432Z"
+  "publishedAt": "2026-12-15T13:36:23.015Z"
 }
