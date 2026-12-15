@@ -1,15 +1,22 @@
 {
-  "version": "1.30.385",
-  "tag": "v1.30.385",
-  "sha256": "af46da3b5ab56822a97c12d6d126cff9c9277cadaad42a4af2dbc8f65c0bc666",
-  "apkSizeBytes": 28809714,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.385/app-release.apk",
+  "version": "1.30.386",
+  "tag": "v1.30.386",
+  "sha256": "6a85c242e276372ab9e762dfc42f7977ee99cfe62725b9255591c470c0c8de5b",
+  "apkSizeBytes": 28810342,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.386/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Lista della Spesa: ripristina riconoscimento prezzi e supermercati con supporto multi-sottotipo e offerte assortite",
+  "releaseNotes": "- Lista della Spesa: elimina blocchi su inserimento, rimozione e spunta articoli",
   "highlights": [
-    "Lista della Spesa: ripristina riconoscimento prezzi e supermercati con supporto multi-sottotipo e offerte assortite"
+    "Lista della Spesa: elimina blocchi su inserimento, rimozione e spunta articoli"
   ],
   "history": [
+    {
+      "version": "1.30.386",
+      "publishedAt": "2026-12-15T11:22:55.432Z",
+      "notes": [
+        "Lista della Spesa: elimina blocchi su inserimento, rimozione e spunta articoli"
+      ]
+    },
     {
       "version": "1.30.385",
       "publishedAt": "2026-12-14T21:47:38.071Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Riscritto motore a griglia 2D con prova unitaria €/kg, blocco sovrascritture legacy e verifica live pagina"
       ]
-    },
-    {
-      "version": "1.30.370",
-      "publishedAt": "2026-12-09T22:40:42.591Z",
-      "notes": [
-        "Volantini: lettura reale offerte nei volantini, ricerca per pagina esatta e spotlight nel lettore"
-      ]
     }
   ],
-  "publishedAt": "2026-12-14T21:47:38.071Z"
+  "publishedAt": "2026-12-15T11:22:55.432Z"
 }
