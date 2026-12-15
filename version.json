@@ -1,15 +1,22 @@
 {
-  "version": "1.30.390",
-  "tag": "v1.30.390",
-  "sha256": "66f62ada4ee514464e7e7c4e8ede190498b24e58867682a54aa7138f7766f011",
-  "apkSizeBytes": 28839047,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.390/app-release.apk",
+  "version": "1.30.391",
+  "tag": "v1.30.391",
+  "sha256": "d246afcec257976af0b8458e51ab844b94aa43d3b4f8ed5e2da3316028d85f95",
+  "apkSizeBytes": 28844458,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.391/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Arredamento 3D: manuali PDF originali IKEA e UI Planner minimal scandinava",
+  "releaseNotes": "- Auto e Garage: centro comandi OBD-II strutturato e scansione BLE/Classic potenziata",
   "highlights": [
-    "Arredamento 3D: manuali PDF originali IKEA e UI Planner minimal scandinava"
+    "Auto e Garage: centro comandi OBD-II strutturato e scansione BLE/Classic potenziata"
   ],
   "history": [
+    {
+      "version": "1.30.391",
+      "publishedAt": "2026-12-15T22:35:47.152Z",
+      "notes": [
+        "Auto e Garage: centro comandi OBD-II strutturato e scansione BLE/Classic potenziata"
+      ]
+    },
     {
       "version": "1.30.390",
       "publishedAt": "2026-12-15T22:30:57.249Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Aggiunta universal multi-supermarket brand e taxonomy product matcher"
       ]
-    },
-    {
-      "version": "1.30.376",
-      "publishedAt": "2026-12-12T17:50:37.702Z",
-      "notes": [
-        "Auto-zoom offers senza box, save price/store a list e detect store via GPS"
-      ]
     }
   ],
-  "publishedAt": "2026-12-15T22:30:57.249Z"
+  "publishedAt": "2026-12-15T22:35:47.152Z"
 }
