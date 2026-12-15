@@ -1,15 +1,22 @@
 {
-  "version": "1.30.391",
-  "tag": "v1.30.391",
-  "sha256": "d246afcec257976af0b8458e51ab844b94aa43d3b4f8ed5e2da3316028d85f95",
-  "apkSizeBytes": 28844458,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.391/app-release.apk",
+  "version": "1.30.392",
+  "tag": "v1.30.392",
+  "sha256": "1eb59a170215bdc561ec8d4cf3f55b273cf4f96aeed110db95d28dd0a62717f7",
+  "apkSizeBytes": 28926579,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.392/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Auto e Garage: centro comandi OBD-II strutturato e scansione BLE/Classic potenziata",
+  "releaseNotes": "- Volantini: auto-aggiornamento continuo multi-portale e copertura 187 catene",
   "highlights": [
-    "Auto e Garage: centro comandi OBD-II strutturato e scansione BLE/Classic potenziata"
+    "Volantini: auto-aggiornamento continuo multi-portale e copertura 187 catene"
   ],
   "history": [
+    {
+      "version": "1.30.392",
+      "publishedAt": "2026-12-15T23:07:52.039Z",
+      "notes": [
+        "Volantini: auto-aggiornamento continuo multi-portale e copertura 187 catene"
+      ]
+    },
     {
       "version": "1.30.391",
       "publishedAt": "2026-12-15T22:35:47.152Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Color barcode scanner green e show store logos su store detection e offers"
       ]
-    },
-    {
-      "version": "1.30.377",
-      "publishedAt": "2026-12-12T20:52:54.889Z",
-      "notes": [
-        "Aggiunta universal multi-supermarket brand e taxonomy product matcher"
-      ]
     }
   ],
-  "publishedAt": "2026-12-15T22:35:47.152Z"
+  "publishedAt": "2026-12-15T23:07:52.039Z"
 }
