@@ -1,15 +1,22 @@
 {
-  "version": "1.30.392",
-  "tag": "v1.30.392",
-  "sha256": "1eb59a170215bdc561ec8d4cf3f55b273cf4f96aeed110db95d28dd0a62717f7",
-  "apkSizeBytes": 28926579,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.392/app-release.apk",
+  "version": "1.30.393",
+  "tag": "v1.30.393",
+  "sha256": "0242fba7a8bdec3de3bcd31a5897f14015926d088954dc8437cf39683bc73eb6",
+  "apkSizeBytes": 28927065,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.393/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Volantini: auto-aggiornamento continuo multi-portale e copertura 187 catene",
+  "releaseNotes": "- Interfaccia: risolto mobile viewport overflow in IKEA manuals e app-wide responsive containers",
   "highlights": [
-    "Volantini: auto-aggiornamento continuo multi-portale e copertura 187 catene"
+    "Interfaccia: risolto mobile viewport overflow in IKEA manuals e app-wide responsive containers"
   ],
   "history": [
+    {
+      "version": "1.30.393",
+      "publishedAt": "2026-12-15T23:21:01.203Z",
+      "notes": [
+        "Interfaccia: risolto mobile viewport overflow in IKEA manuals e app-wide responsive containers"
+      ]
+    },
     {
       "version": "1.30.392",
       "publishedAt": "2026-12-15T23:07:52.039Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Auto e Garage: implement automatic odometer systems (BT+GPS, OBD-II BLE, dashboard OCR)"
       ]
-    },
-    {
-      "version": "1.30.378",
-      "publishedAt": "2026-12-12T20:56:59.300Z",
-      "notes": [
-        "Color barcode scanner green e show store logos su store detection e offers"
-      ]
     }
   ],
-  "publishedAt": "2026-12-15T23:07:52.039Z"
+  "publishedAt": "2026-12-15T23:21:01.203Z"
 }
