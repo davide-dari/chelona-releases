@@ -1,15 +1,22 @@
 {
-  "version": "1.30.388",
-  "tag": "v1.30.388",
-  "sha256": "edf80657d38cbcca3d1e506e551f6e906bf08245321611e13ca6fc06bcd93a11",
-  "apkSizeBytes": 28833274,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.388/app-release.apk",
+  "version": "1.30.389",
+  "tag": "v1.30.389",
+  "sha256": "f5033d11d7c5964cf0dd964515c909db33ba37144f565f91e7cd7868353a3aa3",
+  "apkSizeBytes": 28838187,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.389/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Arredamento 3D: studio 3D interattivo per Planner IKEA stile originale",
+  "releaseNotes": "- Arredamento 3D: manuali PDF visualizzabili, 3D rastrelliere/cassetti/ante e prezzi live IKEA.it",
   "highlights": [
-    "Arredamento 3D: studio 3D interattivo per Planner IKEA stile originale"
+    "Arredamento 3D: manuali PDF visualizzabili, 3D rastrelliere/cassetti/ante e prezzi live IKEA.it"
   ],
   "history": [
+    {
+      "version": "1.30.389",
+      "publishedAt": "2026-12-15T20:12:48.252Z",
+      "notes": [
+        "Arredamento 3D: manuali PDF visualizzabili, 3D rastrelliere/cassetti/ante e prezzi live IKEA.it"
+      ]
+    },
     {
       "version": "1.30.388",
       "publishedAt": "2026-12-15T17:06:06.038Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Aggiornamento a Chelona AI response UI, preserve chat state e highlight flyer offers"
       ]
-    },
-    {
-      "version": "1.30.374",
-      "publishedAt": "2026-12-10T21:54:53.420Z",
-      "notes": [
-        "Live offers e full sections in Chelona AI, bug/dead-code cleanup e voice notes in Chat + BitChat"
-      ]
     }
   ],
-  "publishedAt": "2026-12-15T17:06:06.038Z"
+  "publishedAt": "2026-12-15T20:12:48.252Z"
 }
