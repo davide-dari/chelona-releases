@@ -1,15 +1,22 @@
 {
-  "version": "1.30.393",
-  "tag": "v1.30.393",
-  "sha256": "0242fba7a8bdec3de3bcd31a5897f14015926d088954dc8437cf39683bc73eb6",
-  "apkSizeBytes": 28927065,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.393/app-release.apk",
+  "version": "1.30.394",
+  "tag": "v1.30.394",
+  "sha256": "7c3053aab98014be47d12d3a15eaeef3d0d2d379d09648b67ef9b4e4dc420948",
+  "apkSizeBytes": 28932379,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.394/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Interfaccia: risolto mobile viewport overflow in IKEA manuals e app-wide responsive containers",
+  "releaseNotes": "- Volantini: compare active supermarket flyer offers against lista della spesa su selection or GPS detection",
   "highlights": [
-    "Interfaccia: risolto mobile viewport overflow in IKEA manuals e app-wide responsive containers"
+    "Volantini: compare active supermarket flyer offers against lista della spesa su selection or GPS detection"
   ],
   "history": [
+    {
+      "version": "1.30.394",
+      "publishedAt": "2026-12-15T23:52:01.348Z",
+      "notes": [
+        "Volantini: compare active supermarket flyer offers against lista della spesa su selection or GPS detection"
+      ]
+    },
     {
       "version": "1.30.393",
       "publishedAt": "2026-12-15T23:21:01.203Z",
@@ -107,14 +114,7 @@
       "notes": [
         "V1.30.380: rimozione viaggio GPS e foto auto con scontorno trasparente AI"
       ]
-    },
-    {
-      "version": "1.30.379",
-      "publishedAt": "2026-12-12T21:39:34.572Z",
-      "notes": [
-        "Auto e Garage: implement automatic odometer systems (BT+GPS, OBD-II BLE, dashboard OCR)"
-      ]
     }
   ],
-  "publishedAt": "2026-12-15T23:21:01.203Z"
+  "publishedAt": "2026-12-15T23:52:01.348Z"
 }
