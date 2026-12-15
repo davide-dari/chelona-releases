@@ -1,15 +1,22 @@
 {
-  "version": "1.30.389",
-  "tag": "v1.30.389",
-  "sha256": "f5033d11d7c5964cf0dd964515c909db33ba37144f565f91e7cd7868353a3aa3",
-  "apkSizeBytes": 28838187,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.389/app-release.apk",
+  "version": "1.30.390",
+  "tag": "v1.30.390",
+  "sha256": "66f62ada4ee514464e7e7c4e8ede190498b24e58867682a54aa7138f7766f011",
+  "apkSizeBytes": 28839047,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.390/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Arredamento 3D: manuali PDF visualizzabili, 3D rastrelliere/cassetti/ante e prezzi live IKEA.it",
+  "releaseNotes": "- Arredamento 3D: manuali PDF originali IKEA e UI Planner minimal scandinava",
   "highlights": [
-    "Arredamento 3D: manuali PDF visualizzabili, 3D rastrelliere/cassetti/ante e prezzi live IKEA.it"
+    "Arredamento 3D: manuali PDF originali IKEA e UI Planner minimal scandinava"
   ],
   "history": [
+    {
+      "version": "1.30.390",
+      "publishedAt": "2026-12-15T22:30:57.249Z",
+      "notes": [
+        "Arredamento 3D: manuali PDF originali IKEA e UI Planner minimal scandinava"
+      ]
+    },
     {
       "version": "1.30.389",
       "publishedAt": "2026-12-15T20:12:48.252Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Auto-zoom offers senza box, save price/store a list e detect store via GPS"
       ]
-    },
-    {
-      "version": "1.30.375",
-      "publishedAt": "2026-12-11T23:29:25.232Z",
-      "notes": [
-        "Aggiornamento a Chelona AI response UI, preserve chat state e highlight flyer offers"
-      ]
     }
   ],
-  "publishedAt": "2026-12-15T20:12:48.252Z"
+  "publishedAt": "2026-12-15T22:30:57.249Z"
 }
