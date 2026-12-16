@@ -1,15 +1,22 @@
 {
-  "version": "1.30.398",
-  "tag": "v1.30.398",
-  "sha256": "5e025db4551cc8371ed09c420b1ec3ab706dc1a1c3a85e985ac58bb1dc56e6d4",
-  "apkSizeBytes": 28936001,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.398/app-release.apk",
+  "version": "1.30.399",
+  "tag": "v1.30.399",
+  "sha256": "da15cf14b2f15abc17582d6126e3ab4953e664acf55c4b80f7149a5f9660d30c",
+  "apkSizeBytes": 28938280,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.399/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Strip standalone promo cards con loyalty badge e optimize Cucina/Spesa ricerca",
+  "releaseNotes": "- Non-overlapping + aggiunta-a-list pins in all chains e reader modes",
   "highlights": [
-    "Strip standalone promo cards con loyalty badge e optimize Cucina/Spesa ricerca"
+    "Non-overlapping + aggiunta-a-list pins in all chains e reader modes"
   ],
   "history": [
+    {
+      "version": "1.30.399",
+      "publishedAt": "2026-12-16T21:14:10.533Z",
+      "notes": [
+        "Non-overlapping + aggiunta-a-list pins in all chains e reader modes"
+      ]
+    },
     {
       "version": "1.30.398",
       "publishedAt": "2026-12-16T20:28:22.175Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Lista della Spesa: ripristina riconoscimento prezzi e supermercati con supporto multi-sottotipo e offerte assortite"
       ]
-    },
-    {
-      "version": "1.30.384",
-      "publishedAt": "2026-12-13T16:09:12.546Z",
-      "notes": [
-        "V1.30.384: isolamento bidirezionale generico/specialista su tutte le famiglie alimentari (biscotti/Pavesini, formaggi, salumi, pasta)"
-      ]
     }
   ],
-  "publishedAt": "2026-12-16T20:28:22.175Z"
+  "publishedAt": "2026-12-16T21:14:10.533Z"
 }
