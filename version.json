@@ -1,15 +1,22 @@
 {
-  "version": "1.30.400",
-  "tag": "v1.30.400",
-  "sha256": "02a39c17c95381b253d658a27248e5b61f1527d965f267745809caefd6cc2844",
-  "apkSizeBytes": 28939319,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.400/app-release.apk",
+  "version": "1.30.401",
+  "tag": "v1.30.401",
+  "sha256": "731b6fda50cb3447737ddd3fa20a61efb444e3f324d4a27de02289e021cf4b7a",
+  "apkSizeBytes": 28940109,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.401/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Aggiunta swipe-back gesture e ordered step-back priority",
+  "releaseNotes": "- Aggiunta quick + grocery action su every flyer card e portal finestra",
   "highlights": [
-    "Aggiunta swipe-back gesture e ordered step-back priority"
+    "Aggiunta quick + grocery action su every flyer card e portal finestra"
   ],
   "history": [
+    {
+      "version": "1.30.401",
+      "publishedAt": "2026-12-16T21:59:55.286Z",
+      "notes": [
+        "Aggiunta quick + grocery action su every flyer card e portal finestra"
+      ]
+    },
     {
       "version": "1.30.400",
       "publishedAt": "2026-12-16T21:17:43.853Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Arredamento 3D: planner IKEA 2D/3D con inserimento stanza 3D, guida fori 32mm e manuali digitali"
       ]
-    },
-    {
-      "version": "1.30.386",
-      "publishedAt": "2026-12-15T11:22:55.432Z",
-      "notes": [
-        "Lista della Spesa: elimina blocchi su inserimento, rimozione e spunta articoli"
-      ]
     }
   ],
-  "publishedAt": "2026-12-16T21:17:43.853Z"
+  "publishedAt": "2026-12-16T21:59:55.286Z"
 }
