@@ -1,15 +1,22 @@
 {
-  "version": "1.30.401",
-  "tag": "v1.30.401",
-  "sha256": "731b6fda50cb3447737ddd3fa20a61efb444e3f324d4a27de02289e021cf4b7a",
-  "apkSizeBytes": 28940109,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.401/app-release.apk",
+  "version": "1.30.402",
+  "tag": "v1.30.402",
+  "sha256": "88f61a2fa90786f5ff41f4e8669409e73b77cce34fe68f2b15f24278e2d36ee9",
+  "apkSizeBytes": 28940414,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.402/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Aggiunta quick + grocery action su every flyer card e portal finestra",
+  "releaseNotes": "- Recover side-by-side offers e show visible + price pills su every flyer item",
   "highlights": [
-    "Aggiunta quick + grocery action su every flyer card e portal finestra"
+    "Recover side-by-side offers e show visible + price pills su every flyer item"
   ],
   "history": [
+    {
+      "version": "1.30.402",
+      "publishedAt": "2026-12-16T22:27:02.412Z",
+      "notes": [
+        "Recover side-by-side offers e show visible + price pills su every flyer item"
+      ]
+    },
     {
       "version": "1.30.401",
       "publishedAt": "2026-12-16T21:59:55.286Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Arredamento 3D: studio 3D interattivo per Planner IKEA stile originale"
       ]
-    },
-    {
-      "version": "1.30.387",
-      "publishedAt": "2026-12-15T13:36:23.015Z",
-      "notes": [
-        "Arredamento 3D: planner IKEA 2D/3D con inserimento stanza 3D, guida fori 32mm e manuali digitali"
-      ]
     }
   ],
-  "publishedAt": "2026-12-16T21:59:55.286Z"
+  "publishedAt": "2026-12-16T22:27:02.412Z"
 }
