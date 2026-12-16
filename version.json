@@ -1,15 +1,22 @@
 {
-  "version": "1.30.394",
-  "tag": "v1.30.394",
-  "sha256": "7c3053aab98014be47d12d3a15eaeef3d0d2d379d09648b67ef9b4e4dc420948",
-  "apkSizeBytes": 28932379,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.394/app-release.apk",
+  "version": "1.30.395",
+  "tag": "v1.30.395",
+  "sha256": "e03c63e322ec9957ac6dbf886a68c7523d3b26b95d9261e442acf8b4016d2567",
+  "apkSizeBytes": 28932242,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.395/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Volantini: compare active supermarket flyer offers against lista della spesa su selection or GPS detection",
+  "releaseNotes": "- Lista della Spesa: show only active supermarket offers under lista della spesa items",
   "highlights": [
-    "Volantini: compare active supermarket flyer offers against lista della spesa su selection or GPS detection"
+    "Lista della Spesa: show only active supermarket offers under lista della spesa items"
   ],
   "history": [
+    {
+      "version": "1.30.395",
+      "publishedAt": "2026-12-16T16:19:30.828Z",
+      "notes": [
+        "Lista della Spesa: show only active supermarket offers under lista della spesa items"
+      ]
+    },
     {
       "version": "1.30.394",
       "publishedAt": "2026-12-15T23:52:01.348Z",
@@ -107,14 +114,7 @@
       "notes": [
         "V1.30.381: console OBD-II completa con sensori live, DTC, VIN e km complessivi auto"
       ]
-    },
-    {
-      "version": "1.30.380",
-      "publishedAt": "2026-12-12T23:00:37.442Z",
-      "notes": [
-        "V1.30.380: rimozione viaggio GPS e foto auto con scontorno trasparente AI"
-      ]
     }
   ],
-  "publishedAt": "2026-12-15T23:52:01.348Z"
+  "publishedAt": "2026-12-16T16:19:30.828Z"
 }
