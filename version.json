@@ -1,15 +1,22 @@
 {
-  "version": "1.30.399",
-  "tag": "v1.30.399",
-  "sha256": "da15cf14b2f15abc17582d6126e3ab4953e664acf55c4b80f7149a5f9660d30c",
-  "apkSizeBytes": 28938280,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.399/app-release.apk",
+  "version": "1.30.400",
+  "tag": "v1.30.400",
+  "sha256": "02a39c17c95381b253d658a27248e5b61f1527d965f267745809caefd6cc2844",
+  "apkSizeBytes": 28939319,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.400/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Non-overlapping + aggiunta-a-list pins in all chains e reader modes",
+  "releaseNotes": "- Aggiunta swipe-back gesture e ordered step-back priority",
   "highlights": [
-    "Non-overlapping + aggiunta-a-list pins in all chains e reader modes"
+    "Aggiunta swipe-back gesture e ordered step-back priority"
   ],
   "history": [
+    {
+      "version": "1.30.400",
+      "publishedAt": "2026-12-16T21:17:43.853Z",
+      "notes": [
+        "Aggiunta swipe-back gesture e ordered step-back priority"
+      ]
+    },
     {
       "version": "1.30.399",
       "publishedAt": "2026-12-16T21:14:10.533Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Lista della Spesa: elimina blocchi su inserimento, rimozione e spunta articoli"
       ]
-    },
-    {
-      "version": "1.30.385",
-      "publishedAt": "2026-12-14T21:47:38.071Z",
-      "notes": [
-        "Lista della Spesa: ripristina riconoscimento prezzi e supermercati con supporto multi-sottotipo e offerte assortite"
-      ]
     }
   ],
-  "publishedAt": "2026-12-16T21:14:10.533Z"
+  "publishedAt": "2026-12-16T21:17:43.853Z"
 }
