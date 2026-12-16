@@ -1,15 +1,22 @@
 {
-  "version": "1.30.395",
-  "tag": "v1.30.395",
-  "sha256": "e03c63e322ec9957ac6dbf886a68c7523d3b26b95d9261e442acf8b4016d2567",
-  "apkSizeBytes": 28932242,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.395/app-release.apk",
+  "version": "1.30.396",
+  "tag": "v1.30.396",
+  "sha256": "89a12ff08bf17aee9db3c7e01df022f640e7373943b3ad3e89f438be79d6d4d6",
+  "apkSizeBytes": 28933967,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.396/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Lista della Spesa: show only active supermarket offers under lista della spesa items",
+  "releaseNotes": "- Volantini: extract e display all live flyer offers per selected/detected store senza 60-item or 3-per-group truncation",
   "highlights": [
-    "Lista della Spesa: show only active supermarket offers under lista della spesa items"
+    "Volantini: extract e display all live flyer offers per selected/detected store senza 60-item or 3-per-group truncation"
   ],
   "history": [
+    {
+      "version": "1.30.396",
+      "publishedAt": "2026-12-16T17:29:35.241Z",
+      "notes": [
+        "Volantini: extract e display all live flyer offers per selected/detected store senza 60-item or 3-per-group truncation"
+      ]
+    },
     {
       "version": "1.30.395",
       "publishedAt": "2026-12-16T16:19:30.828Z",
@@ -107,14 +114,7 @@
       "notes": [
         "V1.30.382: blocco falsi positivi alimenti/non-food (mandarino vs Mandarina Duck) e sottotipi rigorosi"
       ]
-    },
-    {
-      "version": "1.30.381",
-      "publishedAt": "2026-12-13T12:01:53.639Z",
-      "notes": [
-        "V1.30.381: console OBD-II completa con sensori live, DTC, VIN e km complessivi auto"
-      ]
     }
   ],
-  "publishedAt": "2026-12-16T16:19:30.828Z"
+  "publishedAt": "2026-12-16T17:29:35.241Z"
 }
