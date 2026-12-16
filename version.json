@@ -1,15 +1,22 @@
 {
-  "version": "1.30.396",
-  "tag": "v1.30.396",
-  "sha256": "89a12ff08bf17aee9db3c7e01df022f640e7373943b3ad3e89f438be79d6d4d6",
-  "apkSizeBytes": 28933967,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.396/app-release.apk",
+  "version": "1.30.397",
+  "tag": "v1.30.397",
+  "sha256": "2ffa64686226432b774ff5d11bb3f6d3cc3512cf08e9d691235922af94a41607",
+  "apkSizeBytes": 28934546,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.397/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Volantini: extract e display all live flyer offers per selected/detected store senza 60-item or 3-per-group truncation",
+  "releaseNotes": "- Volantini: memoize volantiniDb e flyer lookups, yield live parser e virtualize list rendering",
   "highlights": [
-    "Volantini: extract e display all live flyer offers per selected/detected store senza 60-item or 3-per-group truncation"
+    "Volantini: memoize volantiniDb e flyer lookups, yield live parser e virtualize list rendering"
   ],
   "history": [
+    {
+      "version": "1.30.397",
+      "publishedAt": "2026-12-16T18:34:02.085Z",
+      "notes": [
+        "Volantini: memoize volantiniDb e flyer lookups, yield live parser e virtualize list rendering"
+      ]
+    },
     {
       "version": "1.30.396",
       "publishedAt": "2026-12-16T17:29:35.241Z",
@@ -107,14 +114,7 @@
       "notes": [
         "V1.30.383: riconoscimento semantico alimenti e sanitizzazione offerte in sezione Offerte e Volantini"
       ]
-    },
-    {
-      "version": "1.30.382",
-      "publishedAt": "2026-12-13T13:32:39.393Z",
-      "notes": [
-        "V1.30.382: blocco falsi positivi alimenti/non-food (mandarino vs Mandarina Duck) e sottotipi rigorosi"
-      ]
     }
   ],
-  "publishedAt": "2026-12-16T17:29:35.241Z"
+  "publishedAt": "2026-12-16T18:34:02.085Z"
 }
