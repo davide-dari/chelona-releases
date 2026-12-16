@@ -1,15 +1,22 @@
 {
-  "version": "1.30.397",
-  "tag": "v1.30.397",
-  "sha256": "2ffa64686226432b774ff5d11bb3f6d3cc3512cf08e9d691235922af94a41607",
-  "apkSizeBytes": 28934546,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.397/app-release.apk",
+  "version": "1.30.398",
+  "tag": "v1.30.398",
+  "sha256": "5e025db4551cc8371ed09c420b1ec3ab706dc1a1c3a85e985ac58bb1dc56e6d4",
+  "apkSizeBytes": 28936001,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.398/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Volantini: memoize volantiniDb e flyer lookups, yield live parser e virtualize list rendering",
+  "releaseNotes": "- Strip standalone promo cards con loyalty badge e optimize Cucina/Spesa ricerca",
   "highlights": [
-    "Volantini: memoize volantiniDb e flyer lookups, yield live parser e virtualize list rendering"
+    "Strip standalone promo cards con loyalty badge e optimize Cucina/Spesa ricerca"
   ],
   "history": [
+    {
+      "version": "1.30.398",
+      "publishedAt": "2026-12-16T20:28:22.175Z",
+      "notes": [
+        "Strip standalone promo cards con loyalty badge e optimize Cucina/Spesa ricerca"
+      ]
+    },
     {
       "version": "1.30.397",
       "publishedAt": "2026-12-16T18:34:02.085Z",
@@ -107,14 +114,7 @@
       "notes": [
         "V1.30.384: isolamento bidirezionale generico/specialista su tutte le famiglie alimentari (biscotti/Pavesini, formaggi, salumi, pasta)"
       ]
-    },
-    {
-      "version": "1.30.383",
-      "publishedAt": "2026-12-13T14:32:36.289Z",
-      "notes": [
-        "V1.30.383: riconoscimento semantico alimenti e sanitizzazione offerte in sezione Offerte e Volantini"
-      ]
     }
   ],
-  "publishedAt": "2026-12-16T18:34:02.085Z"
+  "publishedAt": "2026-12-16T20:28:22.175Z"
 }
