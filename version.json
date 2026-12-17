@@ -1,15 +1,22 @@
 {
-  "version": "1.30.404",
-  "tag": "v1.30.404",
-  "sha256": "dd4bf2430e23c3c800928af64200ecd138d90d0d28bd603d58fa9ebe1271961e",
-  "apkSizeBytes": 28965227,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.404/app-release.apk",
+  "version": "1.30.405",
+  "tag": "v1.30.405",
+  "sha256": "0c9d9bb662340ed2354d7a5bd2b40a73a1ebf4241718ddb1c104b056c9367c60",
+  "apkSizeBytes": 28965368,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.405/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- OEM Car Launcher APK con Junsun app drawer, media player e navigation",
+  "releaseNotes": "- Sincronizzazione native bridge init, widescreen 3-pannello OEM layout e immersive header",
   "highlights": [
-    "OEM Car Launcher APK con Junsun app drawer, media player e navigation"
+    "Sincronizzazione native bridge init, widescreen 3-pannello OEM layout e immersive header"
   ],
   "history": [
+    {
+      "version": "1.30.405",
+      "publishedAt": "2026-12-17T09:36:26.058Z",
+      "notes": [
+        "Sincronizzazione native bridge init, widescreen 3-pannello OEM layout e immersive header"
+      ]
+    },
     {
       "version": "1.30.404",
       "publishedAt": "2026-12-17T09:21:14.860Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Auto e Garage: centro comandi OBD-II strutturato e scansione BLE/Classic potenziata"
       ]
-    },
-    {
-      "version": "1.30.390",
-      "publishedAt": "2026-12-15T22:30:57.249Z",
-      "notes": [
-        "Arredamento 3D: manuali PDF originali IKEA e UI Planner minimal scandinava"
-      ]
     }
   ],
-  "publishedAt": "2026-12-17T09:21:14.860Z"
+  "publishedAt": "2026-12-17T09:36:26.058Z"
 }
