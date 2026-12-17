@@ -1,15 +1,22 @@
 {
-  "version": "1.30.406",
-  "tag": "v1.30.406",
-  "sha256": "96204d07cb60b69bb2ef3d7d051a2d9f100c38781279e4b83b41595bd70f1e71",
-  "apkSizeBytes": 28984091,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.406/app-release.apk",
+  "version": "1.30.407",
+  "tag": "v1.30.407",
+  "sha256": "a699d898ae6c0b4652c4a379860bf6aebe6938d9f7128f1bd7a242ef431f3e36",
+  "apkSizeBytes": 28988700,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.407/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Route saved places e Cockpit nav a Android Auto Google Maps via Bluetooth",
+  "releaseNotes": "- Arredamento 3D: photographic PBR textures, window daylight portal rig, contact AO e MeshPhysical materials",
   "highlights": [
-    "Route saved places e Cockpit nav a Android Auto Google Maps via Bluetooth"
+    "Arredamento 3D: photographic PBR textures, window daylight portal rig, contact AO e MeshPhysical materials"
   ],
   "history": [
+    {
+      "version": "1.30.407",
+      "publishedAt": "2026-12-17T12:45:40.470Z",
+      "notes": [
+        "Arredamento 3D: photographic PBR textures, window daylight portal rig, contact AO e MeshPhysical materials"
+      ]
+    },
     {
       "version": "1.30.406",
       "publishedAt": "2026-12-17T11:23:17.059Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Interfaccia: risolto mobile viewport overflow in IKEA manuals e app-wide responsive containers"
       ]
-    },
-    {
-      "version": "1.30.392",
-      "publishedAt": "2026-12-15T23:07:52.039Z",
-      "notes": [
-        "Volantini: auto-aggiornamento continuo multi-portale e copertura 187 catene"
-      ]
     }
   ],
-  "publishedAt": "2026-12-17T11:23:17.059Z"
+  "publishedAt": "2026-12-17T12:45:40.470Z"
 }
