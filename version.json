@@ -1,15 +1,22 @@
 {
-  "version": "1.30.403",
-  "tag": "v1.30.403",
-  "sha256": "da76e3f6b0bad2d845eeab92dd1630e37c89ab79e880471e90e0d10ffbf47355",
-  "apkSizeBytes": 28949664,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.403/app-release.apk",
+  "version": "1.30.404",
+  "tag": "v1.30.404",
+  "sha256": "dd4bf2430e23c3c800928af64200ecd138d90d0d28bd603d58fa9ebe1271961e",
+  "apkSizeBytes": 28965227,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.404/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Dual-APK Phone + Chelona Auto con Bluetooth SPP sincronizzazione e Junsun CANBUS",
+  "releaseNotes": "- OEM Car Launcher APK con Junsun app drawer, media player e navigation",
   "highlights": [
-    "Dual-APK Phone + Chelona Auto con Bluetooth SPP sincronizzazione e Junsun CANBUS"
+    "OEM Car Launcher APK con Junsun app drawer, media player e navigation"
   ],
   "history": [
+    {
+      "version": "1.30.404",
+      "publishedAt": "2026-12-17T09:21:14.860Z",
+      "notes": [
+        "OEM Car Launcher APK con Junsun app drawer, media player e navigation"
+      ]
+    },
     {
       "version": "1.30.403",
       "publishedAt": "2026-12-17T08:42:18.349Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Arredamento 3D: manuali PDF originali IKEA e UI Planner minimal scandinava"
       ]
-    },
-    {
-      "version": "1.30.389",
-      "publishedAt": "2026-12-15T20:12:48.252Z",
-      "notes": [
-        "Arredamento 3D: manuali PDF visualizzabili, 3D rastrelliere/cassetti/ante e prezzi live IKEA.it"
-      ]
     }
   ],
-  "publishedAt": "2026-12-17T08:42:18.349Z"
+  "publishedAt": "2026-12-17T09:21:14.860Z"
 }
