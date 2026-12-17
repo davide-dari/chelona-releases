@@ -1,15 +1,22 @@
 {
-  "version": "1.30.405",
-  "tag": "v1.30.405",
-  "sha256": "0c9d9bb662340ed2354d7a5bd2b40a73a1ebf4241718ddb1c104b056c9367c60",
-  "apkSizeBytes": 28965368,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.405/app-release.apk",
+  "version": "1.30.406",
+  "tag": "v1.30.406",
+  "sha256": "96204d07cb60b69bb2ef3d7d051a2d9f100c38781279e4b83b41595bd70f1e71",
+  "apkSizeBytes": 28984091,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.406/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Sincronizzazione native bridge init, widescreen 3-pannello OEM layout e immersive header",
+  "releaseNotes": "- Route saved places e Cockpit nav a Android Auto Google Maps via Bluetooth",
   "highlights": [
-    "Sincronizzazione native bridge init, widescreen 3-pannello OEM layout e immersive header"
+    "Route saved places e Cockpit nav a Android Auto Google Maps via Bluetooth"
   ],
   "history": [
+    {
+      "version": "1.30.406",
+      "publishedAt": "2026-12-17T11:23:17.059Z",
+      "notes": [
+        "Route saved places e Cockpit nav a Android Auto Google Maps via Bluetooth"
+      ]
+    },
     {
       "version": "1.30.405",
       "publishedAt": "2026-12-17T09:36:26.058Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Volantini: auto-aggiornamento continuo multi-portale e copertura 187 catene"
       ]
-    },
-    {
-      "version": "1.30.391",
-      "publishedAt": "2026-12-15T22:35:47.152Z",
-      "notes": [
-        "Auto e Garage: centro comandi OBD-II strutturato e scansione BLE/Classic potenziata"
-      ]
     }
   ],
-  "publishedAt": "2026-12-17T09:36:26.058Z"
+  "publishedAt": "2026-12-17T11:23:17.059Z"
 }
