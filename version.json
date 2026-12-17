@@ -1,15 +1,22 @@
 {
-  "version": "1.30.407",
-  "tag": "v1.30.407",
-  "sha256": "a699d898ae6c0b4652c4a379860bf6aebe6938d9f7128f1bd7a242ef431f3e36",
-  "apkSizeBytes": 28988700,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.407/app-release.apk",
+  "version": "1.30.408",
+  "tag": "v1.30.408",
+  "sha256": "4e3159cfbf46796bd34c3d018ee1793c93cd9f1343b8942d9d937ac8bb2ed3ee",
+  "apkSizeBytes": 28989814,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.408/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Arredamento 3D: photographic PBR textures, window daylight portal rig, contact AO e MeshPhysical materials",
+  "releaseNotes": "- Strict one-way car->phone telemetry sincronizzazione con persistent offline vehicle stats",
   "highlights": [
-    "Arredamento 3D: photographic PBR textures, window daylight portal rig, contact AO e MeshPhysical materials"
+    "Strict one-way car->phone telemetry sincronizzazione con persistent offline vehicle stats"
   ],
   "history": [
+    {
+      "version": "1.30.408",
+      "publishedAt": "2026-12-17T13:13:01.348Z",
+      "notes": [
+        "Strict one-way car->phone telemetry sincronizzazione con persistent offline vehicle stats"
+      ]
+    },
     {
       "version": "1.30.407",
       "publishedAt": "2026-12-17T12:45:40.470Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Volantini: compare active supermarket flyer offers against lista della spesa su selection or GPS detection"
       ]
-    },
-    {
-      "version": "1.30.393",
-      "publishedAt": "2026-12-15T23:21:01.203Z",
-      "notes": [
-        "Interfaccia: risolto mobile viewport overflow in IKEA manuals e app-wide responsive containers"
-      ]
     }
   ],
-  "publishedAt": "2026-12-17T12:45:40.470Z"
+  "publishedAt": "2026-12-17T13:13:01.348Z"
 }
