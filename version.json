@@ -1,15 +1,22 @@
 {
-  "version": "1.30.402",
-  "tag": "v1.30.402",
-  "sha256": "88f61a2fa90786f5ff41f4e8669409e73b77cce34fe68f2b15f24278e2d36ee9",
-  "apkSizeBytes": 28940414,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.402/app-release.apk",
+  "version": "1.30.403",
+  "tag": "v1.30.403",
+  "sha256": "da76e3f6b0bad2d845eeab92dd1630e37c89ab79e880471e90e0d10ffbf47355",
+  "apkSizeBytes": 28949664,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.403/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Recover side-by-side offers e show visible + price pills su every flyer item",
+  "releaseNotes": "- Dual-APK Phone + Chelona Auto con Bluetooth SPP sincronizzazione e Junsun CANBUS",
   "highlights": [
-    "Recover side-by-side offers e show visible + price pills su every flyer item"
+    "Dual-APK Phone + Chelona Auto con Bluetooth SPP sincronizzazione e Junsun CANBUS"
   ],
   "history": [
+    {
+      "version": "1.30.403",
+      "publishedAt": "2026-12-17T08:42:18.349Z",
+      "notes": [
+        "Dual-APK Phone + Chelona Auto con Bluetooth SPP sincronizzazione e Junsun CANBUS"
+      ]
+    },
     {
       "version": "1.30.402",
       "publishedAt": "2026-12-16T22:27:02.412Z",
@@ -107,14 +114,7 @@
       "notes": [
         "Arredamento 3D: manuali PDF visualizzabili, 3D rastrelliere/cassetti/ante e prezzi live IKEA.it"
       ]
-    },
-    {
-      "version": "1.30.388",
-      "publishedAt": "2026-12-15T17:06:06.038Z",
-      "notes": [
-        "Arredamento 3D: studio 3D interattivo per Planner IKEA stile originale"
-      ]
     }
   ],
-  "publishedAt": "2026-12-16T22:27:02.412Z"
+  "publishedAt": "2026-12-17T08:42:18.349Z"
 }
