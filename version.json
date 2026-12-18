@@ -1,15 +1,34 @@
 {
-  "version": "1.30.408",
-  "tag": "v1.30.408",
-  "sha256": "4e3159cfbf46796bd34c3d018ee1793c93cd9f1343b8942d9d937ac8bb2ed3ee",
-  "apkSizeBytes": 28989814,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.408/app-release.apk",
+  "version": "1.30.413",
+  "tag": "v1.30.413",
+  "sha256": "9d42c70592b4e05ffeba52408dbf4da30e59ec537b042b3c3acd27a2c3c6249c",
+  "apkSizeBytes": 29013186,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.413/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "releaseNotes": "- Strict one-way car->phone telemetry sincronizzazione con persistent offline vehicle stats",
+  "carSha256": "b4b40ed3e813af1b182e8b8c1576baff0216adb947b317097f93c51e1ddc1cfa",
+  "carApkSizeBytes": 29013020,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.413/chelona-auto-release.apk",
+  "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
+  "releaseNotes": "- V1.30.413: car-variant auto-updater supporto per e trigger APK release build\n- V1.30.412: Hybrid Rust core engine (WASM + Android JNI) per crypto, PBR noise, fuzzy ricerca e CANBUS\n- V1.30.411: Android Auto Coolwalk Material You Car Launcher UI\n- V1.30.410: window-dependent 3D daylight physics in Day/Sunset/Evening\n- V1.30.409: true edge-a-edge sticky immersive fullscreen per Chelona Car Launcher",
   "highlights": [
-    "Strict one-way car->phone telemetry sincronizzazione con persistent offline vehicle stats"
+    "V1.30.413: car-variant auto-updater supporto per e trigger APK release build",
+    "V1.30.412: Hybrid Rust core engine (WASM + Android JNI) per crypto, PBR noise, fuzzy ricerca e CANBUS",
+    "V1.30.411: Android Auto Coolwalk Material You Car Launcher UI",
+    "V1.30.410: window-dependent 3D daylight physics in Day/Sunset/Evening",
+    "V1.30.409: true edge-a-edge sticky immersive fullscreen per Chelona Car Launcher"
   ],
   "history": [
+    {
+      "version": "1.30.413",
+      "publishedAt": "2026-12-18T19:36:04.419Z",
+      "notes": [
+        "V1.30.413: car-variant auto-updater supporto per e trigger APK release build",
+        "V1.30.412: Hybrid Rust core engine (WASM + Android JNI) per crypto, PBR noise, fuzzy ricerca e CANBUS",
+        "V1.30.411: Android Auto Coolwalk Material You Car Launcher UI",
+        "V1.30.410: window-dependent 3D daylight physics in Day/Sunset/Evening",
+        "V1.30.409: true edge-a-edge sticky immersive fullscreen per Chelona Car Launcher"
+      ]
+    },
     {
       "version": "1.30.408",
       "publishedAt": "2026-12-17T13:13:01.348Z",
@@ -107,14 +126,7 @@
       "notes": [
         "Lista della Spesa: show only active supermarket offers under lista della spesa items"
       ]
-    },
-    {
-      "version": "1.30.394",
-      "publishedAt": "2026-12-15T23:52:01.348Z",
-      "notes": [
-        "Volantini: compare active supermarket flyer offers against lista della spesa su selection or GPS detection"
-      ]
     }
   ],
-  "publishedAt": "2026-12-17T13:13:01.348Z"
+  "publishedAt": "2026-12-18T19:36:04.419Z"
 }
