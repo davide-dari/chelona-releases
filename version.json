@@ -1,23 +1,26 @@
 {
-  "version": "1.30.413",
-  "tag": "v1.30.413",
-  "sha256": "9d42c70592b4e05ffeba52408dbf4da30e59ec537b042b3c3acd27a2c3c6249c",
-  "apkSizeBytes": 29013186,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.413/app-release.apk",
+  "version": "1.30.414",
+  "tag": "v1.30.414",
+  "sha256": "a3203eb9adfc049d77c79580014d0f3b0521bf139d107c73915f77ef6c3de89f",
+  "apkSizeBytes": 29426731,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.414/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "b4b40ed3e813af1b182e8b8c1576baff0216adb947b317097f93c51e1ddc1cfa",
-  "carApkSizeBytes": 29013020,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.413/chelona-auto-release.apk",
+  "carSha256": "c0341c0352888173ec6508587060d6b327fb6ddd9c8b61807f6781ef14b2a764",
+  "carApkSizeBytes": 29426570,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.414/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- V1.30.413: car-variant auto-updater supporto per e trigger APK release build\n- V1.30.412: Hybrid Rust core engine (WASM + Android JNI) per crypto, PBR noise, fuzzy ricerca e CANBUS\n- V1.30.411: Android Auto Coolwalk Material You Car Launcher UI\n- V1.30.410: window-dependent 3D daylight physics in Day/Sunset/Evening\n- V1.30.409: true edge-a-edge sticky immersive fullscreen per Chelona Car Launcher",
+  "releaseNotes": "- Lista della Spesa: offerte e prezzi dai volantini su lista della spesa + scraping potenziato",
   "highlights": [
-    "V1.30.413: car-variant auto-updater supporto per e trigger APK release build",
-    "V1.30.412: Hybrid Rust core engine (WASM + Android JNI) per crypto, PBR noise, fuzzy ricerca e CANBUS",
-    "V1.30.411: Android Auto Coolwalk Material You Car Launcher UI",
-    "V1.30.410: window-dependent 3D daylight physics in Day/Sunset/Evening",
-    "V1.30.409: true edge-a-edge sticky immersive fullscreen per Chelona Car Launcher"
+    "Lista della Spesa: offerte e prezzi dai volantini su lista della spesa + scraping potenziato"
   ],
   "history": [
+    {
+      "version": "1.30.414",
+      "publishedAt": "2026-12-18T23:00:24.148Z",
+      "notes": [
+        "Lista della Spesa: offerte e prezzi dai volantini su lista della spesa + scraping potenziato"
+      ]
+    },
     {
       "version": "1.30.413",
       "publishedAt": "2026-12-18T19:36:04.419Z",
@@ -119,14 +122,7 @@
       "notes": [
         "Volantini: extract e display all live flyer offers per selected/detected store senza 60-item or 3-per-group truncation"
       ]
-    },
-    {
-      "version": "1.30.395",
-      "publishedAt": "2026-12-16T16:19:30.828Z",
-      "notes": [
-        "Lista della Spesa: show only active supermarket offers under lista della spesa items"
-      ]
     }
   ],
-  "publishedAt": "2026-12-18T19:36:04.419Z"
+  "publishedAt": "2026-12-18T23:00:24.148Z"
 }
