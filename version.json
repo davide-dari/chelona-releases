@@ -1,19 +1,26 @@
 {
-  "version": "1.30.414",
-  "tag": "v1.30.414",
-  "sha256": "a3203eb9adfc049d77c79580014d0f3b0521bf139d107c73915f77ef6c3de89f",
-  "apkSizeBytes": 29426731,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.414/app-release.apk",
+  "version": "1.30.415",
+  "tag": "v1.30.415",
+  "sha256": "75f9a14d6f4fc793831517bf72d9144c3cb3cf9a583187661234ea30c3931c6a",
+  "apkSizeBytes": 29427586,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.415/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "c0341c0352888173ec6508587060d6b327fb6ddd9c8b61807f6781ef14b2a764",
-  "carApkSizeBytes": 29426570,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.414/chelona-auto-release.apk",
+  "carSha256": "4131cf33dddc97640056cd1dd4c56e797c7c249ae3fd87c9f231c262e696c31d",
+  "carApkSizeBytes": 29427425,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.415/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Lista della Spesa: offerte e prezzi dai volantini su lista della spesa + scraping potenziato",
+  "releaseNotes": "- Lista della Spesa: velocizza al massimo ricerca offerte, indice invertito e UI lista",
   "highlights": [
-    "Lista della Spesa: offerte e prezzi dai volantini su lista della spesa + scraping potenziato"
+    "Lista della Spesa: velocizza al massimo ricerca offerte, indice invertito e UI lista"
   ],
   "history": [
+    {
+      "version": "1.30.415",
+      "publishedAt": "2026-12-19T20:40:30.499Z",
+      "notes": [
+        "Lista della Spesa: velocizza al massimo ricerca offerte, indice invertito e UI lista"
+      ]
+    },
     {
       "version": "1.30.414",
       "publishedAt": "2026-12-18T23:00:24.148Z",
@@ -115,14 +122,7 @@
       "notes": [
         "Volantini: memoize volantiniDb e flyer lookups, yield live parser e virtualize list rendering"
       ]
-    },
-    {
-      "version": "1.30.396",
-      "publishedAt": "2026-12-16T17:29:35.241Z",
-      "notes": [
-        "Volantini: extract e display all live flyer offers per selected/detected store senza 60-item or 3-per-group truncation"
-      ]
     }
   ],
-  "publishedAt": "2026-12-18T23:00:24.148Z"
+  "publishedAt": "2026-12-19T20:40:30.499Z"
 }
