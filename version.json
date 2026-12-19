@@ -1,19 +1,44 @@
 {
-  "version": "1.30.415",
-  "tag": "v1.30.415",
-  "sha256": "75f9a14d6f4fc793831517bf72d9144c3cb3cf9a583187661234ea30c3931c6a",
-  "apkSizeBytes": 29427586,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.415/app-release.apk",
+  "version": "1.30.416",
+  "tag": "v1.30.416",
+  "sha256": "8caaec376e00acdfd4cf8f04e01ae621a9039988c8f20f76add51b9ab991cdcd",
+  "apkSizeBytes": 29295882,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.416/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "4131cf33dddc97640056cd1dd4c56e797c7c249ae3fd87c9f231c262e696c31d",
-  "carApkSizeBytes": 29427425,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.415/chelona-auto-release.apk",
+  "carSha256": "d5ad501c109a6933b8ec60fff94ec90512efbc3b678eb7ee8f304542e000714f",
+  "carApkSizeBytes": 29295724,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.416/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Lista della Spesa: velocizza al massimo ricerca offerte, indice invertito e UI lista",
+  "releaseNotes": "- Volantini: lettura schede 2D, OCR dual-pass e matching zero falsi positivi\n- Risolto #21 cross-card price bindings, unit-price mismatch, padella/salsa/oligominerale taxonomy e OCR garbage\n- Block coffee macinato in meat, sauce in fresh tomatoes, deodorant+toothpaste merge, parmigiano promo/garbage\n- Guard valid trailing unit/label letters, allow water multipack EUR/l, flag olio-evo/in-padella/salsa-pomodoro\n- Unicode accented word boundaries, extra non-food stores, collision typos, standalone the/te\n- Zero-false-positive taxonomy, mixed-tile e garbage guards, store isolation\n- Preserve TAGLIA/VITAMINA/CLASSE suffixes, match fruit juices, generalize truncated unit strip\n- Reale text.bin geometry, per-row 2D isolation, conflict rejection e unit/title cleanup\n- Address verifier review — slugs, colon-price guard, strict dedup, dual-pass lineKey e auditor gate checks\n- Dual-pass green-channel OCR, full TSV geometry, retailer isolation, dedup e quality gate",
   "highlights": [
-    "Lista della Spesa: velocizza al massimo ricerca offerte, indice invertito e UI lista"
+    "Volantini: lettura schede 2D, OCR dual-pass e matching zero falsi positivi",
+    "Risolto #21 cross-card price bindings, unit-price mismatch, padella/salsa/oligominerale taxonomy e OCR garbage",
+    "Block coffee macinato in meat, sauce in fresh tomatoes, deodorant+toothpaste merge, parmigiano promo/garbage",
+    "Guard valid trailing unit/label letters, allow water multipack EUR/l, flag olio-evo/in-padella/salsa-pomodoro",
+    "Unicode accented word boundaries, extra non-food stores, collision typos, standalone the/te",
+    "Zero-false-positive taxonomy, mixed-tile e garbage guards, store isolation",
+    "Preserve TAGLIA/VITAMINA/CLASSE suffixes, match fruit juices, generalize truncated unit strip",
+    "Reale text.bin geometry, per-row 2D isolation, conflict rejection e unit/title cleanup",
+    "Address verifier review — slugs, colon-price guard, strict dedup, dual-pass lineKey e auditor gate checks",
+    "Dual-pass green-channel OCR, full TSV geometry, retailer isolation, dedup e quality gate"
   ],
   "history": [
+    {
+      "version": "1.30.416",
+      "publishedAt": "2026-12-19T22:19:00.413Z",
+      "notes": [
+        "Volantini: lettura schede 2D, OCR dual-pass e matching zero falsi positivi",
+        "Risolto #21 cross-card price bindings, unit-price mismatch, padella/salsa/oligominerale taxonomy e OCR garbage",
+        "Block coffee macinato in meat, sauce in fresh tomatoes, deodorant+toothpaste merge, parmigiano promo/garbage",
+        "Guard valid trailing unit/label letters, allow water multipack EUR/l, flag olio-evo/in-padella/salsa-pomodoro",
+        "Unicode accented word boundaries, extra non-food stores, collision typos, standalone the/te",
+        "Zero-false-positive taxonomy, mixed-tile e garbage guards, store isolation",
+        "Preserve TAGLIA/VITAMINA/CLASSE suffixes, match fruit juices, generalize truncated unit strip",
+        "Reale text.bin geometry, per-row 2D isolation, conflict rejection e unit/title cleanup",
+        "Address verifier review — slugs, colon-price guard, strict dedup, dual-pass lineKey e auditor gate checks",
+        "Dual-pass green-channel OCR, full TSV geometry, retailer isolation, dedup e quality gate"
+      ]
+    },
     {
       "version": "1.30.415",
       "publishedAt": "2026-12-19T20:40:30.499Z",
@@ -115,14 +140,7 @@
       "notes": [
         "Strip standalone promo cards con loyalty badge e optimize Cucina/Spesa ricerca"
       ]
-    },
-    {
-      "version": "1.30.397",
-      "publishedAt": "2026-12-16T18:34:02.085Z",
-      "notes": [
-        "Volantini: memoize volantiniDb e flyer lookups, yield live parser e virtualize list rendering"
-      ]
     }
   ],
-  "publishedAt": "2026-12-19T20:40:30.499Z"
+  "publishedAt": "2026-12-19T22:19:00.413Z"
 }
