@@ -1,19 +1,26 @@
 {
-  "version": "1.30.418",
-  "tag": "v1.30.418",
-  "sha256": "167d3135d5ac1f19f27abcbee164e3c42a0c2590310b76d3b928064c9dd4c47e",
-  "apkSizeBytes": 29255419,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.418/app-release.apk",
+  "version": "1.30.419",
+  "tag": "v1.30.419",
+  "sha256": "4198f0bdfad2fffa9eaade53a06cf2c905e5925704996c5f06270c8eda2f3872",
+  "apkSizeBytes": 29234061,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.419/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "a72d9e1c1cbcd5a5e8b4be89c055510f1fa8519d361c6a6a0b824ab1dfc59bb1",
-  "carApkSizeBytes": 29255257,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.418/chelona-auto-release.apk",
+  "carSha256": "2ccd696f09c5609903fa7046b7b85a3b3549f7696cafcce37c2acf4b888d8b71",
+  "carApkSizeBytes": 29233897,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.419/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Integra PaddleOCR PP-OCRv4 CPU con alternativa automatica Tesseract",
+  "releaseNotes": "- Layout sideRight, prova matematica etto/kg, cache stabile e filtro date/brand",
   "highlights": [
-    "Integra PaddleOCR PP-OCRv4 CPU con alternativa automatica Tesseract"
+    "Layout sideRight, prova matematica etto/kg, cache stabile e filtro date/brand"
   ],
   "history": [
+    {
+      "version": "1.30.419",
+      "publishedAt": "2026-12-20T23:03:39.561Z",
+      "notes": [
+        "Layout sideRight, prova matematica etto/kg, cache stabile e filtro date/brand"
+      ]
+    },
     {
       "version": "1.30.418",
       "publishedAt": "2026-12-20T11:21:12.299Z",
@@ -124,14 +131,7 @@
       "notes": [
         "Aggiunta quick + grocery action su every flyer card e portal finestra"
       ]
-    },
-    {
-      "version": "1.30.400",
-      "publishedAt": "2026-12-16T21:17:43.853Z",
-      "notes": [
-        "Aggiunta swipe-back gesture e ordered step-back priority"
-      ]
     }
   ],
-  "publishedAt": "2026-12-20T11:21:12.299Z"
+  "publishedAt": "2026-12-20T23:03:39.561Z"
 }
