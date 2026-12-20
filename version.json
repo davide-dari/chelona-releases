@@ -1,19 +1,26 @@
 {
-  "version": "1.30.417",
-  "tag": "v1.30.417",
-  "sha256": "658bb66964bf78d591124cc304b53e9651a258ff17653c59854690f2df9346e4",
-  "apkSizeBytes": 29296043,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.417/app-release.apk",
+  "version": "1.30.418",
+  "tag": "v1.30.418",
+  "sha256": "167d3135d5ac1f19f27abcbee164e3c42a0c2590310b76d3b928064c9dd4c47e",
+  "apkSizeBytes": 29255419,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.418/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "d7279e95e178b51e32dbdddd6378dad1ac5a6ba458acb3d8fb7316b9657cdde3",
-  "carApkSizeBytes": 29295893,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.417/chelona-auto-release.apk",
+  "carSha256": "a72d9e1c1cbcd5a5e8b4be89c055510f1fa8519d361c6a6a0b824ab1dfc59bb1",
+  "carApkSizeBytes": 29255257,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.418/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Lista della Spesa: mostra solo offerte del supermercato selezionato",
+  "releaseNotes": "- Integra PaddleOCR PP-OCRv4 CPU con alternativa automatica Tesseract",
   "highlights": [
-    "Lista della Spesa: mostra solo offerte del supermercato selezionato"
+    "Integra PaddleOCR PP-OCRv4 CPU con alternativa automatica Tesseract"
   ],
   "history": [
+    {
+      "version": "1.30.418",
+      "publishedAt": "2026-12-20T11:21:12.299Z",
+      "notes": [
+        "Integra PaddleOCR PP-OCRv4 CPU con alternativa automatica Tesseract"
+      ]
+    },
     {
       "version": "1.30.417",
       "publishedAt": "2026-12-20T10:18:39.779Z",
@@ -124,14 +131,7 @@
       "notes": [
         "Aggiunta swipe-back gesture e ordered step-back priority"
       ]
-    },
-    {
-      "version": "1.30.399",
-      "publishedAt": "2026-12-16T21:14:10.533Z",
-      "notes": [
-        "Non-overlapping + aggiunta-a-list pins in all chains e reader modes"
-      ]
     }
   ],
-  "publishedAt": "2026-12-20T10:18:39.779Z"
+  "publishedAt": "2026-12-20T11:21:12.299Z"
 }
