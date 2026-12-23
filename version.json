@@ -1,19 +1,26 @@
 {
-  "version": "1.30.421",
-  "tag": "v1.30.421",
-  "sha256": "626deb7e1c9b0e5a9dde39ae0938e051ec68f2d9cbd3acf0210fd4018de79310",
-  "apkSizeBytes": 29355527,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.421/app-release.apk",
+  "version": "1.30.422",
+  "tag": "v1.30.422",
+  "sha256": "e4d160f26cc07856ecbaa3b07e3e4435be4d3c183580893e469958c88791ba8b",
+  "apkSizeBytes": 29348068,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.422/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "f66ca5b7465d0bdf84a61dd9806a87a0d4837d2e7def04b6c1a221dec40c6b12",
-  "carApkSizeBytes": 29355367,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.421/chelona-auto-release.apk",
+  "carSha256": "c6094ddb4c54c7a2beb64e6df24a503d33859b5e23af090af63f7019fba65d82",
+  "carApkSizeBytes": 29347914,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.422/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Volantini: tasti nome+prezzo per alimento e lettura OCR/text.bin potenziata",
+  "releaseNotes": "- Volantini: allineamento pixel-preciso riquadri e tasti sopra ogni alimento",
   "highlights": [
-    "Volantini: tasti nome+prezzo per alimento e lettura OCR/text.bin potenziata"
+    "Volantini: allineamento pixel-preciso riquadri e tasti sopra ogni alimento"
   ],
   "history": [
+    {
+      "version": "1.30.422",
+      "publishedAt": "2026-12-23T20:15:55.033Z",
+      "notes": [
+        "Volantini: allineamento pixel-preciso riquadri e tasti sopra ogni alimento"
+      ]
+    },
     {
       "version": "1.30.421",
       "publishedAt": "2026-12-23T12:02:55.414Z",
@@ -124,14 +131,7 @@
       "notes": [
         "OEM Car Launcher APK con Junsun app drawer, media player e navigation"
       ]
-    },
-    {
-      "version": "1.30.403",
-      "publishedAt": "2026-12-17T08:42:18.349Z",
-      "notes": [
-        "Dual-APK Phone + Chelona Auto con Bluetooth SPP sincronizzazione e Junsun CANBUS"
-      ]
     }
   ],
-  "publishedAt": "2026-12-23T12:02:55.414Z"
+  "publishedAt": "2026-12-23T20:15:55.033Z"
 }
