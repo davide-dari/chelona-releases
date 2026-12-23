@@ -1,19 +1,26 @@
 {
-  "version": "1.30.419",
-  "tag": "v1.30.419",
-  "sha256": "4198f0bdfad2fffa9eaade53a06cf2c905e5925704996c5f06270c8eda2f3872",
-  "apkSizeBytes": 29234061,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.419/app-release.apk",
+  "version": "1.30.420",
+  "tag": "v1.30.420",
+  "sha256": "6b7fb24e48d4169e306eeea57b7cd8b8f1b9450e54cdf93e373f585075f026c5",
+  "apkSizeBytes": 29235108,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.420/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "2ccd696f09c5609903fa7046b7b85a3b3549f7696cafcce37c2acf4b888d8b71",
-  "carApkSizeBytes": 29233897,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.419/chelona-auto-release.apk",
+  "carSha256": "54da4347f7c026f4d4affaf45d65b2c492e7aaae055642817976a296da8f31b1",
+  "carApkSizeBytes": 29234944,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.420/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Layout sideRight, prova matematica etto/kg, cache stabile e filtro date/brand",
+  "releaseNotes": "- Volantini: riquadri interattivi e long-press aggiunta rapida su ogni alimento",
   "highlights": [
-    "Layout sideRight, prova matematica etto/kg, cache stabile e filtro date/brand"
+    "Volantini: riquadri interattivi e long-press aggiunta rapida su ogni alimento"
   ],
   "history": [
+    {
+      "version": "1.30.420",
+      "publishedAt": "2026-12-23T08:42:02.766Z",
+      "notes": [
+        "Volantini: riquadri interattivi e long-press aggiunta rapida su ogni alimento"
+      ]
+    },
     {
       "version": "1.30.419",
       "publishedAt": "2026-12-20T23:03:39.561Z",
@@ -124,14 +131,7 @@
       "notes": [
         "Recover side-by-side offers e show visible + price pills su every flyer item"
       ]
-    },
-    {
-      "version": "1.30.401",
-      "publishedAt": "2026-12-16T21:59:55.286Z",
-      "notes": [
-        "Aggiunta quick + grocery action su every flyer card e portal finestra"
-      ]
     }
   ],
-  "publishedAt": "2026-12-20T23:03:39.561Z"
+  "publishedAt": "2026-12-23T08:42:02.766Z"
 }
