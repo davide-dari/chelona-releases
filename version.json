@@ -1,19 +1,26 @@
 {
-  "version": "1.30.423",
-  "tag": "v1.30.423",
-  "sha256": "0a401b6750058ea8eca46e808867830e899bb0192521e5032e522ea79b98b6db",
-  "apkSizeBytes": 29955991,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.423/app-release.apk",
+  "version": "1.30.424",
+  "tag": "v1.30.424",
+  "sha256": "44fde5cf4ed8801763386a6bf3c03d47bd98bd0f5c616dd98a29b40b10880b34",
+  "apkSizeBytes": 29956331,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.424/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "9b2bc8fcd2bb9d4f135bf36a10c5fcc522d4e789e18ccea162a921d2b94fa896",
-  "carApkSizeBytes": 29955851,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.423/chelona-auto-release.apk",
+  "carSha256": "2401aaff3d81f065457e236283af3df6e9e143dcb086dcec312f477c7051e1b9",
+  "carApkSizeBytes": 29956195,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.424/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- AdBlock VPN DNS locale (86k domini), Browser no-ads/cookie e auto-rifiuta cookie",
+  "releaseNotes": "- Aggiunge scheda Impostazioni/Backup e card Chelona Shield VPN in Profilo",
   "highlights": [
-    "AdBlock VPN DNS locale (86k domini), Browser no-ads/cookie e auto-rifiuta cookie"
+    "Aggiunge scheda Impostazioni/Backup e card Chelona Shield VPN in Profilo"
   ],
   "history": [
+    {
+      "version": "1.30.424",
+      "publishedAt": "2026-12-26T23:26:16.262Z",
+      "notes": [
+        "Aggiunge scheda Impostazioni/Backup e card Chelona Shield VPN in Profilo"
+      ]
+    },
     {
       "version": "1.30.423",
       "publishedAt": "2026-12-26T23:00:35.346Z",
@@ -124,14 +131,7 @@
       "notes": [
         "Route saved places e Cockpit nav a Android Auto Google Maps via Bluetooth"
       ]
-    },
-    {
-      "version": "1.30.405",
-      "publishedAt": "2026-12-17T09:36:26.058Z",
-      "notes": [
-        "Sincronizzazione native bridge init, widescreen 3-pannello OEM layout e immersive header"
-      ]
     }
   ],
-  "publishedAt": "2026-12-26T23:00:35.346Z"
+  "publishedAt": "2026-12-26T23:26:16.262Z"
 }
