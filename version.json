@@ -1,19 +1,26 @@
 {
-  "version": "1.30.422",
-  "tag": "v1.30.422",
-  "sha256": "e4d160f26cc07856ecbaa3b07e3e4435be4d3c183580893e469958c88791ba8b",
-  "apkSizeBytes": 29348068,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.422/app-release.apk",
+  "version": "1.30.423",
+  "tag": "v1.30.423",
+  "sha256": "0a401b6750058ea8eca46e808867830e899bb0192521e5032e522ea79b98b6db",
+  "apkSizeBytes": 29955991,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.423/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "c6094ddb4c54c7a2beb64e6df24a503d33859b5e23af090af63f7019fba65d82",
-  "carApkSizeBytes": 29347914,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.422/chelona-auto-release.apk",
+  "carSha256": "9b2bc8fcd2bb9d4f135bf36a10c5fcc522d4e789e18ccea162a921d2b94fa896",
+  "carApkSizeBytes": 29955851,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.423/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Volantini: allineamento pixel-preciso riquadri e tasti sopra ogni alimento",
+  "releaseNotes": "- AdBlock VPN DNS locale (86k domini), Browser no-ads/cookie e auto-rifiuta cookie",
   "highlights": [
-    "Volantini: allineamento pixel-preciso riquadri e tasti sopra ogni alimento"
+    "AdBlock VPN DNS locale (86k domini), Browser no-ads/cookie e auto-rifiuta cookie"
   ],
   "history": [
+    {
+      "version": "1.30.423",
+      "publishedAt": "2026-12-26T23:00:35.346Z",
+      "notes": [
+        "AdBlock VPN DNS locale (86k domini), Browser no-ads/cookie e auto-rifiuta cookie"
+      ]
+    },
     {
       "version": "1.30.422",
       "publishedAt": "2026-12-23T20:15:55.033Z",
@@ -124,14 +131,7 @@
       "notes": [
         "Sincronizzazione native bridge init, widescreen 3-pannello OEM layout e immersive header"
       ]
-    },
-    {
-      "version": "1.30.404",
-      "publishedAt": "2026-12-17T09:21:14.860Z",
-      "notes": [
-        "OEM Car Launcher APK con Junsun app drawer, media player e navigation"
-      ]
     }
   ],
-  "publishedAt": "2026-12-23T20:15:55.033Z"
+  "publishedAt": "2026-12-26T23:00:35.346Z"
 }
