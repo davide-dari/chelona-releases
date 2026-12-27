@@ -1,19 +1,26 @@
 {
-  "version": "1.30.427",
-  "tag": "v1.30.427",
-  "sha256": "aca8d9c51f22807cf6664b894af1e8d2149134805212d9b2bd7b95ac32225b82",
-  "apkSizeBytes": 29964127,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.427/app-release.apk",
+  "version": "1.30.428",
+  "tag": "v1.30.428",
+  "sha256": "9f83e43b8e5d285dec4f2ca23ca51250cb571990f337922baf28a12b7571dafa",
+  "apkSizeBytes": 30034868,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.428/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "745aab02409dbee0e3cda30aaa435e081b6ea085b024faebe3fb82f4a7146ac4",
-  "carApkSizeBytes": 29963991,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.427/chelona-auto-release.apk",
+  "carSha256": "bd357dac4dcfc500a4a262906d0beb6e35a116c0653d92446d57e9c95164e7b1",
+  "carApkSizeBytes": 30034738,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.428/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Spese di gruppo: aggiunto tasto Elimina gruppo visibile sulle card, nell'header e nelle impostazioni",
+  "releaseNotes": "- Volantini: scansione automatica sempre attiva dei nuovi volantini (text.bin + ML Kit OCR nativo) per cerchiare subito tutte le offerte",
   "highlights": [
-    "Spese di gruppo: aggiunto tasto Elimina gruppo visibile sulle card, nell'header e nelle impostazioni"
+    "Volantini: scansione automatica sempre attiva dei nuovi volantini (text.bin + ML Kit OCR nativo) per cerchiare subito tutte le offerte"
   ],
   "history": [
+    {
+      "version": "1.30.428",
+      "publishedAt": "2026-12-27T22:04:14.107Z",
+      "notes": [
+        "Volantini: scansione automatica sempre attiva dei nuovi volantini (text.bin + ML Kit OCR nativo) per cerchiare subito tutte le offerte"
+      ]
+    },
     {
       "version": "1.30.427",
       "publishedAt": "2026-12-27T21:39:59.299Z",
@@ -120,18 +127,7 @@
       "notes": [
         "Lista della Spesa: offerte e prezzi dai volantini su lista della spesa + scraping potenziato"
       ]
-    },
-    {
-      "version": "1.30.413",
-      "publishedAt": "2026-12-18T19:36:04.419Z",
-      "notes": [
-        "V1.30.413: car-variant auto-updater supporto per e trigger APK release build",
-        "V1.30.412: Hybrid Rust core engine (WASM + Android JNI) per crypto, PBR noise, fuzzy ricerca e CANBUS",
-        "V1.30.411: Android Auto Coolwalk Material You Car Launcher UI",
-        "V1.30.410: window-dependent 3D daylight physics in Day/Sunset/Evening",
-        "V1.30.409: true edge-a-edge sticky immersive fullscreen per Chelona Car Launcher"
-      ]
     }
   ],
-  "publishedAt": "2026-12-27T21:39:59.299Z"
+  "publishedAt": "2026-12-27T22:04:14.107Z"
 }
