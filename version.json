@@ -1,19 +1,26 @@
 {
-  "version": "1.30.425",
-  "tag": "v1.30.425",
-  "sha256": "5f77e001e849cc65d6a85124b170fb3d4b1596dc568455016766fcc52892cced",
-  "apkSizeBytes": 29956722,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.425/app-release.apk",
+  "version": "1.30.426",
+  "tag": "v1.30.426",
+  "sha256": "a453a726cb2e6419a729a29d934dcbe13f0be21fed38f679be655f234aef1c0a",
+  "apkSizeBytes": 29963937,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.426/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "fad720f0ee25a95b82c53eb03b5639ebb46bdcb22531952514a2f59633da8f37",
-  "carApkSizeBytes": 29956588,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.425/chelona-auto-release.apk",
+  "carSha256": "d32170c9761238434b120d3beb07a03308209ee6dc12220401d544d02215d566",
+  "carApkSizeBytes": 29963786,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.426/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Lista della Spesa: indice incrementale offerte, yield per pagina e lazy sincronizzazione supermercati",
+  "releaseNotes": "- Spese di gruppo stile Splitwise: saldi chiari, salda debiti, 5 metodi di divisione, multi-pagatore, commenti e attività",
   "highlights": [
-    "Lista della Spesa: indice incrementale offerte, yield per pagina e lazy sincronizzazione supermercati"
+    "Spese di gruppo stile Splitwise: saldi chiari, salda debiti, 5 metodi di divisione, multi-pagatore, commenti e attività"
   ],
   "history": [
+    {
+      "version": "1.30.426",
+      "publishedAt": "2026-12-27T21:19:27.559Z",
+      "notes": [
+        "Spese di gruppo stile Splitwise: saldi chiari, salda debiti, 5 metodi di divisione, multi-pagatore, commenti e attività"
+      ]
+    },
     {
       "version": "1.30.425",
       "publishedAt": "2026-12-27T13:18:38.727Z",
@@ -124,14 +131,7 @@
       "notes": [
         "Strict one-way car->phone telemetry sincronizzazione con persistent offline vehicle stats"
       ]
-    },
-    {
-      "version": "1.30.407",
-      "publishedAt": "2026-12-17T12:45:40.470Z",
-      "notes": [
-        "Arredamento 3D: photographic PBR textures, window daylight portal rig, contact AO e MeshPhysical materials"
-      ]
     }
   ],
-  "publishedAt": "2026-12-27T13:18:38.727Z"
+  "publishedAt": "2026-12-27T21:19:27.559Z"
 }
