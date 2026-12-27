@@ -1,19 +1,26 @@
 {
-  "version": "1.30.426",
-  "tag": "v1.30.426",
-  "sha256": "a453a726cb2e6419a729a29d934dcbe13f0be21fed38f679be655f234aef1c0a",
-  "apkSizeBytes": 29963937,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.426/app-release.apk",
+  "version": "1.30.427",
+  "tag": "v1.30.427",
+  "sha256": "aca8d9c51f22807cf6664b894af1e8d2149134805212d9b2bd7b95ac32225b82",
+  "apkSizeBytes": 29964127,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.427/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "d32170c9761238434b120d3beb07a03308209ee6dc12220401d544d02215d566",
-  "carApkSizeBytes": 29963786,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.426/chelona-auto-release.apk",
+  "carSha256": "745aab02409dbee0e3cda30aaa435e081b6ea085b024faebe3fb82f4a7146ac4",
+  "carApkSizeBytes": 29963991,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.427/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Spese di gruppo stile Splitwise: saldi chiari, salda debiti, 5 metodi di divisione, multi-pagatore, commenti e attività",
+  "releaseNotes": "- Spese di gruppo: aggiunto tasto Elimina gruppo visibile sulle card, nell'header e nelle impostazioni",
   "highlights": [
-    "Spese di gruppo stile Splitwise: saldi chiari, salda debiti, 5 metodi di divisione, multi-pagatore, commenti e attività"
+    "Spese di gruppo: aggiunto tasto Elimina gruppo visibile sulle card, nell'header e nelle impostazioni"
   ],
   "history": [
+    {
+      "version": "1.30.427",
+      "publishedAt": "2026-12-27T21:39:59.299Z",
+      "notes": [
+        "Spese di gruppo: aggiunto tasto Elimina gruppo visibile sulle card, nell'header e nelle impostazioni"
+      ]
+    },
     {
       "version": "1.30.426",
       "publishedAt": "2026-12-27T21:19:27.559Z",
@@ -124,14 +131,7 @@
         "V1.30.410: window-dependent 3D daylight physics in Day/Sunset/Evening",
         "V1.30.409: true edge-a-edge sticky immersive fullscreen per Chelona Car Launcher"
       ]
-    },
-    {
-      "version": "1.30.408",
-      "publishedAt": "2026-12-17T13:13:01.348Z",
-      "notes": [
-        "Strict one-way car->phone telemetry sincronizzazione con persistent offline vehicle stats"
-      ]
     }
   ],
-  "publishedAt": "2026-12-27T21:19:27.559Z"
+  "publishedAt": "2026-12-27T21:39:59.299Z"
 }
