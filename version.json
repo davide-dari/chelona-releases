@@ -1,19 +1,26 @@
 {
-  "version": "1.30.424",
-  "tag": "v1.30.424",
-  "sha256": "44fde5cf4ed8801763386a6bf3c03d47bd98bd0f5c616dd98a29b40b10880b34",
-  "apkSizeBytes": 29956331,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.424/app-release.apk",
+  "version": "1.30.425",
+  "tag": "v1.30.425",
+  "sha256": "5f77e001e849cc65d6a85124b170fb3d4b1596dc568455016766fcc52892cced",
+  "apkSizeBytes": 29956722,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.425/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "2401aaff3d81f065457e236283af3df6e9e143dcb086dcec312f477c7051e1b9",
-  "carApkSizeBytes": 29956195,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.424/chelona-auto-release.apk",
+  "carSha256": "fad720f0ee25a95b82c53eb03b5639ebb46bdcb22531952514a2f59633da8f37",
+  "carApkSizeBytes": 29956588,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.425/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Aggiunge scheda Impostazioni/Backup e card Chelona Shield VPN in Profilo",
+  "releaseNotes": "- Lista della Spesa: indice incrementale offerte, yield per pagina e lazy sincronizzazione supermercati",
   "highlights": [
-    "Aggiunge scheda Impostazioni/Backup e card Chelona Shield VPN in Profilo"
+    "Lista della Spesa: indice incrementale offerte, yield per pagina e lazy sincronizzazione supermercati"
   ],
   "history": [
+    {
+      "version": "1.30.425",
+      "publishedAt": "2026-12-27T13:18:38.727Z",
+      "notes": [
+        "Lista della Spesa: indice incrementale offerte, yield per pagina e lazy sincronizzazione supermercati"
+      ]
+    },
     {
       "version": "1.30.424",
       "publishedAt": "2026-12-26T23:26:16.262Z",
@@ -124,14 +131,7 @@
       "notes": [
         "Arredamento 3D: photographic PBR textures, window daylight portal rig, contact AO e MeshPhysical materials"
       ]
-    },
-    {
-      "version": "1.30.406",
-      "publishedAt": "2026-12-17T11:23:17.059Z",
-      "notes": [
-        "Route saved places e Cockpit nav a Android Auto Google Maps via Bluetooth"
-      ]
     }
   ],
-  "publishedAt": "2026-12-26T23:26:16.262Z"
+  "publishedAt": "2026-12-27T13:18:38.727Z"
 }
