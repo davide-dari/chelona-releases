@@ -1,19 +1,26 @@
 {
-  "version": "1.30.428",
-  "tag": "v1.30.428",
-  "sha256": "9f83e43b8e5d285dec4f2ca23ca51250cb571990f337922baf28a12b7571dafa",
-  "apkSizeBytes": 30034868,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.428/app-release.apk",
+  "version": "1.30.429",
+  "tag": "v1.30.429",
+  "sha256": "26fe2d1b8b825c33d09d736417d160f510c3748b13d08eb2a948134afb10793e",
+  "apkSizeBytes": 30036824,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.429/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "bd357dac4dcfc500a4a262906d0beb6e35a116c0653d92446d57e9c95164e7b1",
-  "carApkSizeBytes": 30034738,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.428/chelona-auto-release.apk",
+  "carSha256": "9379279498b3c51e9d11bc815b614a6d636a6a0c7607ceb5fd732de7c75632b4",
+  "carApkSizeBytes": 30036686,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.429/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Volantini: scansione automatica sempre attiva dei nuovi volantini (text.bin + ML Kit OCR nativo) per cerchiare subito tutte le offerte",
+  "releaseNotes": "- Volantini: ricerca supermercati fuzzy istantanea (es. triscout -> Ipertriscount) e query fluide senza lag",
   "highlights": [
-    "Volantini: scansione automatica sempre attiva dei nuovi volantini (text.bin + ML Kit OCR nativo) per cerchiare subito tutte le offerte"
+    "Volantini: ricerca supermercati fuzzy istantanea (es. triscout -> Ipertriscount) e query fluide senza lag"
   ],
   "history": [
+    {
+      "version": "1.30.429",
+      "publishedAt": "2026-12-27T22:50:47.031Z",
+      "notes": [
+        "Volantini: ricerca supermercati fuzzy istantanea (es. triscout -> Ipertriscount) e query fluide senza lag"
+      ]
+    },
     {
       "version": "1.30.428",
       "publishedAt": "2026-12-27T22:04:14.107Z",
@@ -120,14 +127,7 @@
       "notes": [
         "Lista della Spesa: velocizza al massimo ricerca offerte, indice invertito e UI lista"
       ]
-    },
-    {
-      "version": "1.30.414",
-      "publishedAt": "2026-12-18T23:00:24.148Z",
-      "notes": [
-        "Lista della Spesa: offerte e prezzi dai volantini su lista della spesa + scraping potenziato"
-      ]
     }
   ],
-  "publishedAt": "2026-12-27T22:04:14.107Z"
+  "publishedAt": "2026-12-27T22:50:47.031Z"
 }
