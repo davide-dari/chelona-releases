@@ -1,19 +1,26 @@
 {
-  "version": "1.30.429",
-  "tag": "v1.30.429",
-  "sha256": "26fe2d1b8b825c33d09d736417d160f510c3748b13d08eb2a948134afb10793e",
-  "apkSizeBytes": 30036824,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.429/app-release.apk",
+  "version": "1.30.430",
+  "tag": "v1.30.430",
+  "sha256": "9bb08a5ad35f450067689c9ed97e98de5963e1294d52e48fec165b272b023dc1",
+  "apkSizeBytes": 30037996,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.430/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "9379279498b3c51e9d11bc815b614a6d636a6a0c7607ceb5fd732de7c75632b4",
-  "carApkSizeBytes": 30036686,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.429/chelona-auto-release.apk",
+  "carSha256": "986ab71a98735dbce52603de170a7a40e9f3123327f3f82b7a3d70f0bedfba89",
+  "carApkSizeBytes": 30037860,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.430/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Volantini: ricerca supermercati fuzzy istantanea (es. triscout -> Ipertriscount) e query fluide senza lag",
+  "releaseNotes": "- Lista della Spesa: eliminati i blocchi quando aggiungi o togli alimenti (salvataggio coalescente, cache incrementale, risolti race condizioni)",
   "highlights": [
-    "Volantini: ricerca supermercati fuzzy istantanea (es. triscout -> Ipertriscount) e query fluide senza lag"
+    "Lista della Spesa: eliminati i blocchi quando aggiungi o togli alimenti (salvataggio coalescente, cache incrementale, risolti race condizioni)"
   ],
   "history": [
+    {
+      "version": "1.30.430",
+      "publishedAt": "2026-12-28T22:10:35.406Z",
+      "notes": [
+        "Lista della Spesa: eliminati i blocchi quando aggiungi o togli alimenti (salvataggio coalescente, cache incrementale, risolti race condizioni)"
+      ]
+    },
     {
       "version": "1.30.429",
       "publishedAt": "2026-12-27T22:50:47.031Z",
@@ -120,14 +127,7 @@
         "Address verifier review — slugs, colon-price guard, strict dedup, dual-pass lineKey e auditor gate checks",
         "Dual-pass green-channel OCR, full TSV geometry, retailer isolation, dedup e quality gate"
       ]
-    },
-    {
-      "version": "1.30.415",
-      "publishedAt": "2026-12-19T20:40:30.499Z",
-      "notes": [
-        "Lista della Spesa: velocizza al massimo ricerca offerte, indice invertito e UI lista"
-      ]
     }
   ],
-  "publishedAt": "2026-12-27T22:50:47.031Z"
+  "publishedAt": "2026-12-28T22:10:35.406Z"
 }
