@@ -1,19 +1,26 @@
 {
-  "version": "1.30.430",
-  "tag": "v1.30.430",
-  "sha256": "9bb08a5ad35f450067689c9ed97e98de5963e1294d52e48fec165b272b023dc1",
-  "apkSizeBytes": 30037996,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.430/app-release.apk",
+  "version": "1.30.431",
+  "tag": "v1.30.431",
+  "sha256": "d0b1b854efa093b36ce9936370f90e3834582136e55d46a7f8cc0697b46c9854",
+  "apkSizeBytes": 30039272,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.431/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "986ab71a98735dbce52603de170a7a40e9f3123327f3f82b7a3d70f0bedfba89",
-  "carApkSizeBytes": 30037860,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.430/chelona-auto-release.apk",
+  "carSha256": "dfe7b742e5ae617a025f447d9fee17c94607bcfe92a60337efbee4481d2251d4",
+  "carApkSizeBytes": 30039136,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.431/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Lista della Spesa: eliminati i blocchi quando aggiungi o togli alimenti (salvataggio coalescente, cache incrementale, risolti race condizioni)",
+  "releaseNotes": "- Lista della Spesa: apertura istantanea (preload chunk, prewarm non bloccante indice offerte, resolveOfferTarget O(1) e cache semantica 16k)",
   "highlights": [
-    "Lista della Spesa: eliminati i blocchi quando aggiungi o togli alimenti (salvataggio coalescente, cache incrementale, risolti race condizioni)"
+    "Lista della Spesa: apertura istantanea (preload chunk, prewarm non bloccante indice offerte, resolveOfferTarget O(1) e cache semantica 16k)"
   ],
   "history": [
+    {
+      "version": "1.30.431",
+      "publishedAt": "2026-12-29T11:54:15.399Z",
+      "notes": [
+        "Lista della Spesa: apertura istantanea (preload chunk, prewarm non bloccante indice offerte, resolveOfferTarget O(1) e cache semantica 16k)"
+      ]
+    },
     {
       "version": "1.30.430",
       "publishedAt": "2026-12-28T22:10:35.406Z",
@@ -111,23 +118,7 @@
       "notes": [
         "Lista della Spesa: mostra solo offerte del supermercato selezionato"
       ]
-    },
-    {
-      "version": "1.30.416",
-      "publishedAt": "2026-12-19T22:19:00.413Z",
-      "notes": [
-        "Volantini: lettura schede 2D, OCR dual-pass e matching zero falsi positivi",
-        "Risolto #21 cross-card price bindings, unit-price mismatch, padella/salsa/oligominerale taxonomy e OCR garbage",
-        "Block coffee macinato in meat, sauce in fresh tomatoes, deodorant+toothpaste merge, parmigiano promo/garbage",
-        "Guard valid trailing unit/label letters, allow water multipack EUR/l, flag olio-evo/in-padella/salsa-pomodoro",
-        "Unicode accented word boundaries, extra non-food stores, collision typos, standalone the/te",
-        "Zero-false-positive taxonomy, mixed-tile e garbage guards, store isolation",
-        "Preserve TAGLIA/VITAMINA/CLASSE suffixes, match fruit juices, generalize truncated unit strip",
-        "Reale text.bin geometry, per-row 2D isolation, conflict rejection e unit/title cleanup",
-        "Address verifier review — slugs, colon-price guard, strict dedup, dual-pass lineKey e auditor gate checks",
-        "Dual-pass green-channel OCR, full TSV geometry, retailer isolation, dedup e quality gate"
-      ]
     }
   ],
-  "publishedAt": "2026-12-28T22:10:35.406Z"
+  "publishedAt": "2026-12-29T11:54:15.399Z"
 }
