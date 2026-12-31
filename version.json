@@ -1,19 +1,26 @@
 {
-  "version": "1.30.433",
-  "tag": "v1.30.433",
-  "sha256": "711edfed7270a3f907e754076fdb3d32a93de6ba74c3b0150f1914f7a52afd26",
-  "apkSizeBytes": 30045177,
-  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.433/app-release.apk",
+  "version": "1.30.434",
+  "tag": "v1.30.434",
+  "sha256": "e72a6062268978132a14853734a4a56f94ee46d20d46bfbe74737c8fae4f411d",
+  "apkSizeBytes": 30055294,
+  "apkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.434/app-release.apk",
   "rawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/app-release.apk",
-  "carSha256": "1abb33dae701be563056395c66af5d937ed7886ef34ccd0a888cca5e2accccef",
-  "carApkSizeBytes": 30045037,
-  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.433/chelona-auto-release.apk",
+  "carSha256": "3279364f0b2952cf3aceb2823ab469c7abfe5f75fba253ee19b12b89b37fd680",
+  "carApkSizeBytes": 30055163,
+  "carApkUrl": "https://github.com/davide-dari/chelona-releases/releases/download/v1.30.434/chelona-auto-release.apk",
   "carRawApkUrl": "https://raw.githubusercontent.com/davide-dari/chelona-releases/main/chelona-auto-release.apk",
-  "releaseNotes": "- Lista della Spesa: primo avvio ultra-rapido (modali scanner/dispensa/confronto lazy e precarico immediato)",
+  "releaseNotes": "- Casa: nuova sezione To-Do List motivazionale con XP, livelli, streak, obiettivo giornaliero, timer focus, sotto-task e template pronti",
   "highlights": [
-    "Lista della Spesa: primo avvio ultra-rapido (modali scanner/dispensa/confronto lazy e precarico immediato)"
+    "Casa: nuova sezione To-Do List motivazionale con XP, livelli, streak, obiettivo giornaliero, timer focus, sotto-task e template pronti"
   ],
   "history": [
+    {
+      "version": "1.30.434",
+      "publishedAt": "2026-12-31T00:13:25.305Z",
+      "notes": [
+        "Casa: nuova sezione To-Do List motivazionale con XP, livelli, streak, obiettivo giornaliero, timer focus, sotto-task e template pronti"
+      ]
+    },
     {
       "version": "1.30.433",
       "publishedAt": "2026-12-30T08:17:28.078Z",
@@ -111,14 +118,7 @@
       "notes": [
         "Volantini: riquadri interattivi e long-press aggiunta rapida su ogni alimento"
       ]
-    },
-    {
-      "version": "1.30.419",
-      "publishedAt": "2026-12-20T23:03:39.561Z",
-      "notes": [
-        "Layout sideRight, prova matematica etto/kg, cache stabile e filtro date/brand"
-      ]
     }
   ],
-  "publishedAt": "2026-12-30T08:17:28.078Z"
+  "publishedAt": "2026-12-31T00:13:25.305Z"
 }
